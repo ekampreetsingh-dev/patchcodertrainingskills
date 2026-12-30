@@ -1,0 +1,43 @@
+{
+  "workflow": "12-step-user-controlled-dubbing",
+  "project": {
+    "source_media": "input/source_video.mp4",
+    "commercial_use": false,
+    "voice_consent_confirmed": false,
+    "notes": "DO NOT run seamless_communication weights (CC-BY-NC-4.0) or Coqui XTTS weights (CPML) if commercial_use is true."
+  },
+  "stages": {
+    "01_ingest": { "extract_mono_16khz_wav": true, "preserve_original_audio_bed": true },
+    "02_language_detection": { "tool": "m-bain/whisperX", "user_override_language": null },
+    "03_transcription_and_diarization": {
+      "tool": "m-bain/whisperX",
+      "forced_alignment": true,
+      "diarize": true,
+      "requires_hf_token_for_pyannote": true
+    },
+    "04_source_subtitles": { "formats": ["srt", "vtt", "json"], "max_cps": 18, "max_lines": 2 },
+    "05_human_subtitle_edit_checkpoint": { "required": true, "approved": false },
+    "06_target_language_selection": { "selected_languages": ["es", "hi"], "approved": false },
+    "07_translation": {
+      "engine_non_commercial": "facebookresearch/seamless_communication (T2TT)",
+      "engine_commercial": "SET_COMMERCIALLY_LICENSED_TRANSLATOR",
+      "duration_aware_phrasing": true
+    },
+    "08_voice_selection_and_consent": {
+      "engine": "idiap/coqui-ai-TTS (PyPI: coqui-tts — active fork of coqui-ai/TTS)",
+      "speaker_voice_map": {
+        "SPEAKER_00": { "voice_id": "USER_SELECTED_PRESET_OR_CONSENTED_WAV", "consent_signed": false }
+      },
+      "approved": false
+    },
+    "09_dubbed_audio_generation": { "cache_speaker_embeddings": true, "output_sample_rate_hz": 24000 },
+    "10_sync_and_mix": {
+      "max_time_stretch_ratio": 1.18,
+      "min_time_stretch_ratio": 0.88,
+      "target_loudness_lufs": -14,
+      "duck_background_db": -16
+    },
+    "11_preview_checkpoint": { "preview_duration_seconds": 30, "approved": false },
+    "12_final_export": { "container": "mp4", "soft_subtitles": true, "burn_in_subtitles": false, "utf8_sidecars": ["srt", "vtt"] }
+  }
+}
