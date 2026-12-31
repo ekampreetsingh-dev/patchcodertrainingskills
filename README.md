@@ -1,154 +1,262 @@
 <div align="center">
 
-<img src="assets/hero-banner.svg" alt="Ultimate-AI-Agent-Skills — Animated Hero Banner" width="100%"/>
+<img src="assets/hero-banner.svg" alt="Ultimate-AI-Agent-Skills — multi-capability AI agent skill library for Claude Code, Codex, Cursor, Antigravity, Gemini CLI, and Copilot" width="100%" />
 
-<br/>
+<img src="assets/typing-banner.svg" alt="7 specialist roles, 30 extracted repos, one safety guard" width="100%" />
 
-[![Skill Categories](https://img.shields.io/badge/Skill%20Categories-7-0D9488?style=for-the-badge)](skills/)
-[![Verified Repos](https://img.shields.io/badge/Verified%20Repos-21%2B8-0284C7?style=for-the-badge)](RESEARCH_METHODOLOGY.md)
-[![Extracted Files](https://img.shields.io/badge/Extracted%20Files-3%2C908-6366F1?style=for-the-badge)](EXTRACTED_REPOS_INDEX.md)
-[![License: MIT](https://img.shields.io/badge/Docs%20License-MIT-10B981?style=for-the-badge)](LICENSE)
-[![Verified Date](https://img.shields.io/badge/API%20Verified-2026--12--30-334155?style=for-the-badge)](RESEARCH_METHODOLOGY.md)
+<br />
 
-<p>
-  <b><a href="USE.md">🚀 Plug Into Any AI / IDE</a></b> •
-  <b><a href="AGENTS.md">📜 AGENTS.md</a></b> •
-  <b><a href="#-seven-skill-categories">Explore Skills</a></b> •
-  <b><a href="EXTRACTED_REPOS_INDEX.md">Extracted Repos (3,908 files)</a></b> •
-  <b><a href="rules/keyword-triggers.md">⚡ Triggers</a></b> •
-  <b><a href="Ultimate_AI_Agent_Skills_Research_Report.docx">Report (.docx)</a></b>
-</p>
+[![Version](https://img.shields.io/badge/version-1.0.0-0D9488?style=for-the-badge&labelColor=070D19)](CHANGELOG.md)
+[![Agents](https://img.shields.io/badge/roles-7-0284C7?style=for-the-badge&labelColor=070D19)](agents/)
+[![Extracted Repos](https://img.shields.io/badge/extracted%20repos-30-6366F1?style=for-the-badge&labelColor=070D19)](EXTRACTED_REPOS_INDEX.md)
+[![Files](https://img.shields.io/badge/real%20files-3%2C908-38BDF8?style=for-the-badge&labelColor=070D19)](EXTRACTED_MANIFEST.json)
+[![CI](https://img.shields.io/badge/CI-validated-10B981?style=for-the-badge&labelColor=070D19)](.github/workflows/validate.yml)
+[![License](https://img.shields.io/badge/docs%20license-MIT-F59E0B?style=for-the-badge&labelColor=070D19)](LICENSE)
+
+<br />
+
+<img src="assets/section-divider.svg" alt="" width="100%" />
 
 </div>
 
-<img src="assets/section-divider.svg" alt="" width="100%"/>
+<br />
 
-> **Mission:** `Ultimate-AI-Agent-Skills` (built in `patchcodertrainingskills` by **Prime Alpha, Mohit, and Spandan**) is a production-minded knowledge and skill foundation for training, equipping, and governing multi-capability AI agents—combining **progressive-disclosure Markdown playbooks**, **3,908 extracted upstream skill/source files** (PR #1 merged into `main`), **mandatory human-approval gates**, **worked examples**, and **objective QA checklists**.
+<table>
+<tr>
+<td width="255" align="center" valign="middle">
 
----
+<img src="assets/team-card.svg" alt="PatchCoder Team — Prime Alpha, Mohit, and Spandan" width="225" />
 
-## 🎯 Seven Skill Categories
+**Prime Alpha · Mohit · Spandan**  
+<sub>Creators &amp; maintainers</sub>
 
-| # | Capability | Playbook | Extracted Folder (Live Files) | Curated Repositories | QA Gate |
-| :-: | --- | --- | --- | --- | --- |
-| **01** | **AI Image Generation** | [01-image-generation.md](skills/01-image-generation.md) | [`01-high-quality-image-generation/`](01-high-quality-image-generation/) | [ComfyUI](https://github.com/Comfy-Org/ComfyUI) · [diffusers](https://github.com/huggingface/diffusers) · [comfy-agent-tools](https://github.com/quinteroac/comfy-agent-tools) + Mohit's list | [Checklist](evaluation/image-quality-checklist.md) |
-| **02** | **UI/UX Planning First** | [02-ui-ux-planning.md](skills/02-ui-ux-planning.md) | [`02-ui-ux-plan-before-implementing/`](02-ui-ux-plan-before-implementing/) | [interface-compass](https://github.com/thanhaq/interface-compass-skills) · [design-skill](https://github.com/scanadi/design-skill) · [anthropics/skills](https://github.com/anthropics/skills) + Mohit's list | [Checklist](evaluation/ui-ux-quality-checklist.md) |
-| **03** | **Web Animations** | [03-web-animations.md](skills/03-web-animations.md) | [`03-web-animations/`](03-web-animations/) | [gsap-skills](https://github.com/greensock/gsap-skills) · [motion](https://github.com/motiondivision/motion) · [lenis](https://github.com/darkroomengineering/lenis) + Mohit's list | [Checklist](evaluation/animation-quality-checklist.md) |
-| **04** | **Python PowerPoint** | [04-python-ppt-generation.md](skills/04-python-ppt-generation.md) | [`04-python-ppt-gen/`](04-python-ppt-gen/) | [python-pptx](https://github.com/scanny/python-pptx) · [anthropics/pptx](https://github.com/anthropics/skills/tree/main/skills/pptx) · [nbconvert](https://github.com/jupyter/nbconvert) | [Checklist](evaluation/presentation-quality-checklist.md) |
-| **05** | **Advanced Presentations** | [05-advanced-presentation-generation.md](skills/05-advanced-presentation-generation.md) | [`05-ppt-generation/`](05-ppt-generation/) | [PptxGenJS](https://github.com/gitbrent/PptxGenJS) · [anthropics/pptx](https://github.com/anthropics/skills/tree/main/skills/pptx) · [slidev](https://github.com/slidevjs/slidev) | [Checklist](evaluation/presentation-quality-checklist.md) |
-| **06** | **Payment Gateways** | [06-payment-gateway-integration.md](skills/06-payment-gateway-integration.md) | [`06-payment-gateway/`](06-payment-gateway/) | [razorpay-python](https://github.com/razorpay/razorpay-python) · [razorpay-mcp](https://github.com/razorpay/razorpay-mcp-server) · [stripe-python](https://github.com/stripe/stripe-python) | [Checklist](evaluation/payment-security-checklist.md) |
-| **07** | **Subtitles & Auto-Dubbing** | [07-subtitles-and-auto-dubbing.md](skills/07-subtitles-and-auto-dubbing.md) | [`07-subtitles-autodubbing-user-choice/`](07-subtitles-autodubbing-user-choice/) | [whisperX](https://github.com/m-bain/whisperX) · [seamless](https://github.com/facebookresearch/seamless_communication) · [coqui-ai/TTS](https://github.com/coqui-ai/TTS) *(fork: [idiap/coqui-ai-TTS](https://github.com/idiap/coqui-ai-TTS))* | [Checklist](evaluation/dubbing-quality-checklist.md) |
+[![GitHub](https://img.shields.io/badge/@ekampreetsingh--dev-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/ekampreetsingh-dev/patchcodertrainingskills)
 
-> **Verification Transparency:** Every playbook documents **3 live-verified entries (21 total)**. Following PR #1, **`main` now also hosts 30 extracted entries (`3,908` files, `77.69 MB`)** including 8 additional unique repos curated by Mohit Vaishnav and the actively maintained **`idiap/coqui-ai-TTS`** fork (`coqui-tts`). Each extracted folder carries its own `SOURCE_MANIFEST.json` and preserved upstream `LICENSE`. See [EXTRACTED_REPOS_INDEX.md](EXTRACTED_REPOS_INDEX.md) and [RESEARCH_METHODOLOGY.md](RESEARCH_METHODOLOGY.md).
+</td>
+<td valign="middle">
 
-<img src="assets/section-divider.svg" alt="" width="100%"/>
+### A multi-capability skill library for AI coding agents &amp; IDEs
 
-## ⚡ Progressive Disclosure Architecture
+Seven specialist roles. Seven live-verified playbooks covering **21 primary GitHub repositories** plus **30 extracted upstream entries (`3,908` real files, `77.69 MB`)** including Mohit Vaishnav's curated list and the active `idiap/coqui-ai-TTS` fork. Seven rule files. Keyword triggers that load the right skill automatically from the prompt. Three pure-Python hooks including a write-time safety guard that blocks live secrets and hard violations before they land on disk.
 
-<p align="center">
-  <img src="assets/architecture-flow.svg" alt="Progressive Disclosure Agent Architecture Pipeline" width="100%"/>
-</p>
+The point is not to list links. **The point is to make an AI agent plan first, execute safely, verify every output, and refuse to ship slop or unsafe code.**
 
-Never dump entire repositories into an LLM's system prompt. Instead, route intent through compact trigger metadata, load **only the 1–2 active playbooks** (or targeted files inside `01..07`), enforce mandatory human-approval gates, and validate every output against `evaluation/*.md`.
+**[Read the manual →](USE.md)** &nbsp;·&nbsp; **[Read the law →](SKILL-LAW.md)** &nbsp;·&nbsp; **[Download Research Report (.docx) →](Ultimate_AI_Agent_Skills_Research_Report.docx)**
 
-<details>
-<summary><b>Click to expand drop-in System Prompt Snippet</b></summary>
+</td>
+</tr>
+</table>
 
-```text
-You have access to the Ultimate-AI-Agent-Skills library under skills/ and
-the extracted upstream skill files under 01-* through 07-*.
-Before executing tasks in image generation, UI/UX design, web animations,
-PowerPoint/Slidev generation, payments, or subtitles/dubbing:
-1. Load ONLY the matching skills/0X-*.md playbook.
-2. Enforce every mandatory workflow and human-approval gate
-   (plan UI/UX before coding, confirm money-moving payment actions,
-   obtain explicit voice consent, check model weight licenses).
-3. Verify your final output against the matching evaluation/*.md checklist.
-```
+<div align="center">
+<img src="assets/section-divider.svg" alt="" width="100%" />
+</div>
 
-</details>
+## Contents
 
-<img src="assets/section-divider.svg" alt="" width="100%"/>
+| Understand | Use | Build &amp; Govern |
+| :--- | :--- | :--- |
+| [The 30-second version](#the-30-second-version)<br>[The problem this solves](#the-problem-this-solves)<br>[Seven skill categories](#seven-skill-categories)<br>[The ten non-negotiables](#the-ten-non-negotiables) | [Install &amp; quick start](#install--quick-start)<br>[Works with](#works-with)<br>[The 7 commands](#the-7-commands)<br>[Extracted repositories](#extracted-repositories) | [Progressive disclosure](#progressive-disclosure)<br>[What is inside](#what-is-inside)<br>[The hooks &amp; safety guard](#the-hooks--safety-guard)<br>[The precedence order](#the-precedence-order) |
 
-## ✨ Key Capabilities & Mandatory Guardrails
+<div align="center">
+<img src="assets/section-divider.svg" alt="" width="100%" />
+</div>
 
-| Pillar | What It Enforces |
-| --- | --- |
-| **Live-Verified Research** | Every URL, branch, star count, license, folder layout, and install snippet verified via GitHub API on **2026-12-30** — zero fabricated methods. |
-| **Planning-First UI/UX** | Hard **11-step pre-implementation gate** — discovery, personas, IA, flows, tokens, wireframes, and hi-fi concepts *approved before coding*. |
-| **60fps Accessible Motion** | Compositor-only transforms, React cleanup (`useGSAP`), Lenis/ScrollTrigger single-ticker sync, and mandatory `prefers-reduced-motion`. |
-| **Payment Safety** | Server-side integer minor-unit pricing, raw-body HMAC webhook checks, idempotency keys, zero raw card storage, and **human approval on money-moving actions**. |
-| **User-Controlled Dubbing** | **12-step pipeline** with subtitle editing, target-language choice, voice selection, explicit consent attestation, and NC weight alerts. |
-| **License Separation** | Clearly separates software code licenses (`MIT`, `Apache-2.0`, `BSD`, `MPL-2.0`, `GPL-3.0`) from **model weight licenses** (`CC-BY-NC-4.0`, `CPML`). |
+## The 30-second version
 
-<details>
-<summary><b>Click to expand Full Repository Structure</b></summary>
+Three questions, answered before any irreversible action runs.
+
+1. **Which domain matches this prompt?** One (or at most two) of the 7 capabilities matched via [`rules/keyword-triggers.md`](rules/keyword-triggers.md) and [`references/keyword-triggers.json`](references/keyword-triggers.json).
+2. **Which role owns the decision?** One of 7 specialist roles in [`agents/`](agents/) — from `ui-ux-architect` (plan-first!) to `payment-security-engineer` (HMAC, idempotency, human confirmation).
+3. **Did it pass the gate?** Objective QA checklists in [`evaluation/`](evaluation/) + write-time guard in [`hooks/safety-guard.py`](hooks/safety-guard.py) that exits `2` on live secrets, `transition: all`, and naked `outline: none`.
 
 ```text
-patchcodertrainingskills/ (main)
-├── README.md
-├── LICENSE
-├── CONTRIBUTING.md
-├── RESEARCH_METHODOLOGY.md
-├── EXTRACTED_REPOS_INDEX.md
-├── EXTRACTED_MANIFEST.json
-├── Ultimate_AI_Agent_Skills_Research_Report.docx
-├── assets/                                  # 13 animated GitHub-native SVGs
-├── skills/                                  # Exactly 7 category playbooks (01..07)
-├── docs/                                    # Architecture, integration, roadmap, security & licensing
-├── examples/                                # Practical reference templates across 6 domains
-├── evaluation/                              # 6 objective quality & security checklists
-├── 01-high-quality-image-generation/        # 6 extracted repos (542 files)
-├── 02-ui-ux-plan-before-implementing/       # 6 extracted repos (1,874 files)
-├── 03-web-animations/                       # 5 extracted repos (375 files)
-├── 04-python-ppt-gen/                       # 3 extracted repos (386 files)
-├── 05-ppt-generation/                       # 3 extracted repos (117 files)
-├── 06-payment-gateway/                      # 3 extracted repos (465 files)
-└── 07-subtitles-autodubbing-user-choice/    # 4 extracted repos (149 files)
-```
-
-</details>
-
-<img src="assets/section-divider.svg" alt="" width="100%"/>
-
-## 🔌 Plug Into Any AI Agent or IDE *(NingX-Style Discovery Format)*
-
-Structured for zero-friction auto-discovery across **Claude Code, Codex, Cursor, Antigravity, Gemini CLI, Windsurf, Copilot, and custom RAG/MCP harnesses** — see full copy-paste setup in **[`USE.md`](USE.md)**.
-
-| Entry Point | Purpose |
-| --- | --- |
-| [`AGENTS.md`](AGENTS.md) / [`CLAUDE.md`](CLAUDE.md) | Master cross-harness constitution read automatically by coding agents & IDEs |
-| [`.claude-plugin/`](.claude-plugin/plugin.json) | Claude Code plugin & marketplace manifests pointing to `plugin/skills/` |
-| [`rules/keyword-triggers.md`](rules/keyword-triggers.md) | Human/agent-readable prompt keyword → skill routing map |
-| [`references/keyword-triggers.json`](references/keyword-triggers.json) | Machine-readable JSON router for custom agents, hooks & RAG pipelines |
-| [`agents/`](agents/) · [`commands/`](commands/) | 7 single-lane specialist role cards + 7 reusable slash-style workflow commands |
-| [`plugin/skills/*/SKILL.md`](plugin/skills/) | 7 `agentskills.io` YAML-frontmatter wrappers linking directly to `skills/01–07.md` & `01–07/` extracted folders |
-
-```text
-# Claude Code quick install
+# Claude Code plugin install
 /plugin marketplace add ekampreetsingh-dev/patchcodertrainingskills
 /plugin install ultimate-ai-agent-skills@patchcoder-skills
 ```
 
-<img src="assets/section-divider.svg" alt="" width="100%"/>
+Not on Claude Code? **[Read `AGENTS.md` or `USE.md`.](#works-with)**
 
-## 📚 Documentation, Manifests & Executive Report
+<div align="center">
+<img src="assets/section-divider.svg" alt="" width="100%" />
+</div>
 
-| Resource | Description |
-| --- | --- |
-| [EXTRACTED_REPOS_INDEX.md](EXTRACTED_REPOS_INDEX.md) | Complete index of all 30 extracted entries, commit SHAs, file counts & commercial-use flags |
-| [EXTRACTED_MANIFEST.json](EXTRACTED_MANIFEST.json) | Machine-readable root manifest for automated agent training pipelines |
-| [docs/architecture.md](docs/architecture.md) | 4-layer progressive disclosure design, multi-skill chaining, and context budgets |
-| [docs/agent-integration-guide.md](docs/agent-integration-guide.md) | Router schema, RAG chunking, Razorpay OAuth MCP setup, and policy guardrails |
-| [docs/learning-roadmap.md](docs/learning-roadmap.md) | Structured 5-phase progression from foundations to multi-skill orchestration |
-| [docs/security-and-licensing.md](docs/security-and-licensing.md) | Complete split-license matrix, payment security baseline, supply-chain & voice ethics |
-| [RESEARCH_METHODOLOGY.md](RESEARCH_METHODOLOGY.md) | Full 21-repo GitHub API verification snapshot + active fork & ecosystem notes |
-| [examples/](examples/) | Reference code & templates across all 6 capability areas |
-| [Ultimate_AI_Agent_Skills_Research_Report.docx](Ultimate_AI_Agent_Skills_Research_Report.docx) | Executive Word report covering all 21 repositories, recommendations, and roadmap |
-| [CONTRIBUTING.md](CONTRIBUTING.md) | Quality gates, link checks, and workflow for updating or replacing upstream repos |
+## The problem this solves
+
+Given generic prompts and zero guardrails, AI agents jump straight into coding bland UI templates, hallucinate deprecated APIs (`coqui-ai/TTS`, `@studio-freight/lenis`, `framer-motion` imports), skip webhook signature verification, burn tokens dumping whole repos into context, and miss non-commercial weight licenses (`CC-BY-NC-4.0`, `CPML`).
+
+| Layer | Mechanism | When It Acts |
+| :--- | :--- | :--- |
+| **Constitution &amp; Rules** | `AGENTS.md`, `SKILL-LAW.md`, `rules/*.md` | Before any plan or code exists |
+| **Triggers** | `rules/keyword-triggers.md` + `hooks/keyword-trigger.py` (`UserPromptSubmit`) | The moment the user prompt lands |
+| **Playbooks &amp; Skills** | `skills/01–07.md` + `plugin/skills/*/SKILL.md` + `01–07/` extracted files | Loaded on demand during execution |
+| **Guard** | `hooks/safety-guard.py` (`PreToolUse`, exit `2`) | At the moment a file write/edit occurs |
+| **QA Gates** | `evaluation/*.md` + `.github/workflows/validate.yml` | Before reporting "done" or merging |
+
+| | Without this library | With Ultimate-AI-Agent-Skills |
+| :--- | :--- | :--- |
+| **Web app request** | Immediately dumps generic Tailwind cards | **11-step UI/UX plan, tokens &amp; wireframe approved first** |
+| **Animations** | `transition: all .3s`, layout thrashing | Compositor-only GSAP / `motion/react` / Lenis + reduced motion |
+| **PowerPoint decks** | Bullet walls, corrupted XML, `Aptos` drift | Story-driven `python-pptx` / `PptxGenJS` / Slidev + `validate.py` + visual QA |
+| **Payments** | Client-trusted totals, unverified webhooks | Server-side minor units, raw-body HMAC, idempotency, human confirm |
+| **Auto-dubbing** | Stale `coqui-ai/TTS`, hidden NC license risk | Active `idiap/coqui-ai-TTS`, 12 user-controlled steps, voice consent &amp; NC alerts |
+| **Context cost** | Whole repos pasted into prompt | Progressive disclosure — 1–2 active playbooks only |
+
+<div align="center">
+<img src="assets/section-divider.svg" alt="" width="100%" />
+</div>
+
+## Seven skill categories
+
+| # | Capability | Role | Playbook | Extracted Folder | Curated Repos | QA Gate |
+| :-: | --- | --- | --- | --- | --- | --- |
+| **01** | **AI Image Gen** | [`image-director`](agents/image-director.md) | [01-image-generation.md](skills/01-image-generation.md) | [`01-high-quality-image-generation/`](01-high-quality-image-generation/) | [ComfyUI](https://github.com/Comfy-Org/ComfyUI) · [diffusers](https://github.com/huggingface/diffusers) · [comfy-agent-tools](https://github.com/quinteroac/comfy-agent-tools) + Mohit's 3 | [Checklist](evaluation/image-quality-checklist.md) |
+| **02** | **UI/UX Plan-First** | [`ui-ux-architect`](agents/ui-ux-architect.md) | [02-ui-ux-planning.md](skills/02-ui-ux-planning.md) | [`02-ui-ux-plan-before-implementing/`](02-ui-ux-plan-before-implementing/) | [interface-compass](https://github.com/thanhaq/interface-compass-skills) · [design-skill](https://github.com/scanadi/design-skill) · [anthropics/skills](https://github.com/anthropics/skills) + Mohit's 3 | [Checklist](evaluation/ui-ux-quality-checklist.md) |
+| **03** | **Web Animations** | [`motion-engineer`](agents/motion-engineer.md) | [03-web-animations.md](skills/03-web-animations.md) | [`03-web-animations/`](03-web-animations/) | [gsap-skills](https://github.com/greensock/gsap-skills) · [motion](https://github.com/motiondivision/motion) · [lenis](https://github.com/darkroomengineering/lenis) + Mohit's 2 | [Checklist](evaluation/animation-quality-checklist.md) |
+| **04** | **Python PPT** | [`python-deck-engineer`](agents/python-deck-engineer.md) | [04-python-ppt-generation.md](skills/04-python-ppt-generation.md) | [`04-python-ppt-gen/`](04-python-ppt-gen/) | [python-pptx](https://github.com/scanny/python-pptx) · [anthropics/pptx](https://github.com/anthropics/skills/tree/main/skills/pptx) · [nbconvert](https://github.com/jupyter/nbconvert) | [Checklist](evaluation/presentation-quality-checklist.md) |
+| **05** | **Advanced PPT** | [`presentation-director`](agents/presentation-director.md) | [05-advanced-presentation-generation.md](skills/05-advanced-presentation-generation.md) | [`05-ppt-generation/`](05-ppt-generation/) | [PptxGenJS](https://github.com/gitbrent/PptxGenJS) · [anthropics/pptx](https://github.com/anthropics/skills/tree/main/skills/pptx) · [slidev](https://github.com/slidevjs/slidev) | [Checklist](evaluation/presentation-quality-checklist.md) |
+| **06** | **Payment Gateways** | [`payment-security-engineer`](agents/payment-security-engineer.md) | [06-payment-gateway-integration.md](skills/06-payment-gateway-integration.md) | [`06-payment-gateway/`](06-payment-gateway/) | [razorpay-python](https://github.com/razorpay/razorpay-python) · [razorpay-mcp](https://github.com/razorpay/razorpay-mcp-server) · [stripe-python](https://github.com/stripe/stripe-python) | [Checklist](evaluation/payment-security-checklist.md) |
+| **07** | **Subtitles &amp; Dub** | [`media-dubbing-engineer`](agents/media-dubbing-engineer.md) | [07-subtitles-and-auto-dubbing.md](skills/07-subtitles-and-auto-dubbing.md) | [`07-subtitles-autodubbing-user-choice/`](07-subtitles-autodubbing-user-choice/) | [whisperX](https://github.com/m-bain/whisperX) · [seamless](https://github.com/facebookresearch/seamless_communication) · [coqui-ai/TTS](https://github.com/coqui-ai/TTS) *(fork: [idiap/coqui-ai-TTS](https://github.com/idiap/coqui-ai-TTS))* | [Checklist](evaluation/dubbing-quality-checklist.md) |
+
+<div align="center">
+<img src="assets/section-divider.svg" alt="" width="100%" />
+</div>
+
+## Progressive disclosure
+
+<p align="center">
+  <img src="assets/architecture-flow.svg" alt="Progressive Disclosure Agent Architecture Pipeline" width="100%" />
+</p>
+
+## The ten non-negotiables
+
+Full contract in **[`SKILL-LAW.md`](SKILL-LAW.md)**.
+
+1. **Plan UI/UX before coding.** Complete discovery, IA, flows, tokens &amp; wireframes — obtain approval before Step 11 code.
+2. **Load only what the prompt needs.** Never dump all 3,908 extracted files into context at once.
+3. **Never fabricate APIs or flags.** Verify against `SOURCE_MANIFEST.json` or live upstream docs.
+4. **Zero hardcoded live secrets.** Blocked at write time by `hooks/safety-guard.py`.
+5. **Raw-body webhook HMAC &amp; idempotency.** Server-side minor-unit pricing; zero raw card storage.
+6. **Human approval on irreversible actions.** Money moves, live keys, multi-GB downloads, paid APIs, custom nodes, template overwrites.
+7. **60fps compositor-only motion &amp; reduced motion.** Zero `transition: all`; zero naked `outline: none`.
+8. **Separate code vs. model weight licenses.** Flag `CC-BY-NC-4.0` (`seamless`), `CPML` (`XTTS`), `GPL-3.0` (`ComfyUI`). Use active fork **`idiap/coqui-ai-TTS`**.
+9. **Explicit voice consent.** Never clone or synthesize a real person's voice without verifiable consent.
+10. **No "done" without verification.** Pass the matching checklist in `evaluation/` before finishing.
+
+<div align="center">
+<img src="assets/section-divider.svg" alt="" width="100%" />
+</div>
+
+## What is inside
+
+```text
+AGENTS.md                       the constitution — every role, rule, skill & hook inherits it
+SKILL-LAW.md                    the 10 non-negotiables, precedence order & domain matrix
+CLAUDE.md                       concise Claude Code bridge
+USE.md                          full setup & usage manual across all IDEs/harnesses
+VERSION / CHANGELOG.md          release tracking (1.0.0)
+
+.claude-plugin/                 plugin.json + marketplace.json (Claude Code discovery)
+.github/workflows/validate.yml  CI validating JSON, paths, hooks, SVGs & 7-skill invariant
+
+agents/                         7 single-lane specialist roles
+  image-director.md             ui-ux-architect.md           motion-engineer.md
+  python-deck-engineer.md       presentation-director.md     payment-security-engineer.md
+  media-dubbing-engineer.md
+
+commands/                       7 slash-style workflow commands
+  /generate-image               /plan-ui                     /animate-ui
+  /build-py-deck                /build-pro-deck              /integrate-payments
+  /dub-video
+
+hooks/                          3 pure-Python hooks (zero external dependencies)
+  hooks.json                    SessionStart + UserPromptSubmit + PreToolUse wiring
+  session-brief.py              prints roster, routes & hard gates at start
+  keyword-trigger.py            injects matching playbook/extracted/checklist paths
+  safety-guard.py               blocks live secrets, transition: all & naked outline: none (exit 2)
+
+rules/                          7 always-loaded rule files
+references/                     keyword-triggers.json (canonical machine router)
+plugin/skills/*/SKILL.md        7 agentskills.io YAML-frontmatter entry points
+skills/                         EXACTLY 7 primary category playbooks (01..07)
+docs/                           architecture, agent integration, roadmap, security & licensing
+evaluation/                     6 objective quality & security checklists
+examples/                       runnable/template examples across all 6 domains
+assets/                         15 GitHub-native animated SVGs (prefers-reduced-motion safe)
+
+01-high-quality-image-generation/      6 extracted repos (542 files)
+02-ui-ux-plan-before-implementing/     6 extracted repos (1,874 files)
+03-web-animations/                     5 extracted repos (375 files)
+04-python-ppt-gen/                     3 extracted repos (386 files)
+05-ppt-generation/                     3 extracted repos (117 files)
+06-payment-gateway/                    3 extracted repos (465 files)
+07-subtitles-autodubbing-user-choice/  4 extracted repos (149 files)
+EXTRACTED_REPOS_INDEX.md               human index of all 30 extracted entries
+EXTRACTED_MANIFEST.json                machine-readable catalog for agent training
+Ultimate_AI_Agent_Skills_Research_Report.docx   executive research report
+```
+
+<div align="center">
+<img src="assets/section-divider.svg" alt="" width="100%" />
+</div>
+
+## The 7 commands
+
+| Command | Role | Purpose |
+| :--- | :--- | :--- |
+| [`/generate-image`](commands/generate-image.md) | `image-director` | Brief → model/license gate → draft → QA → upscale |
+| [`/plan-ui`](commands/plan-ui.md) | `ui-ux-architect` | Mandatory 11-step UI/UX planning &amp; approval gate |
+| [`/animate-ui`](commands/animate-ui.md) | `motion-engineer` | 60fps GSAP / Motion / Lenis + reduced-motion audit |
+| [`/build-py-deck`](commands/build-py-deck.md) | `python-deck-engineer` | `python-pptx` / OOXML / `nbconvert` + `validate.py` |
+| [`/build-pro-deck`](commands/build-pro-deck.md) | `presentation-director` | `PptxGenJS` / Slidev + `apply_theme.js` + visual QA |
+| [`/integrate-payments`](commands/integrate-payments.md) | `payment-security-engineer` | Razorpay/Stripe + raw-body HMAC + idempotency + tests |
+| [`/dub-video`](commands/dub-video.md) | `media-dubbing-engineer` | 12-step user-controlled dubbing + consent + NC check |
+
+## The hooks &amp; safety guard
+
+Details &amp; self-tests in [`hooks/README.md`](hooks/README.md).
+
+```bash
+# Test automatic keyword routing locally:
+echo '{"prompt":"add razorpay webhook in fastapi"}' | python hooks/keyword-trigger.py
+
+# Print session startup brief:
+python hooks/session-brief.py
+```
+
+## Install &amp; quick start
+
+```bash
+git clone https://github.com/ekampreetsingh-dev/patchcodertrainingskills.git
+cd patchcodertrainingskills
+claude --plugin-dir "$PWD"
+```
+
+## Works with
+
+| Harness / IDE | How It Loads This Library |
+| :--- | :--- |
+| **Claude Code** | `.claude-plugin/` + `CLAUDE.md` + `hooks/hooks.json` + `plugin/skills/*/SKILL.md` |
+| **OpenAI Codex** | Reads `AGENTS.md` automatically at repository root |
+| **Cursor / Windsurf / Copilot** | Reference `AGENTS.md` &amp; `rules/keyword-triggers.md` in IDE rules |
+| **Google Antigravity / Gemini CLI** | Open workspace directly or install `plugin/skills/*` into skills dir |
+| **Custom Agents / RAG / MCP** | Route via `references/keyword-triggers.json` + `EXTRACTED_MANIFEST.json` |
+
+Full step-by-step instructions: **[`USE.md`](USE.md)**.
+
+## Extracted repositories
+
+All **30 extracted entries (`3,908` files, `77.69 MB`)** are indexed with exact commit SHAs, extraction modes, file counts, and commercial-use flags in **[`EXTRACTED_REPOS_INDEX.md`](EXTRACTED_REPOS_INDEX.md)** and **[`EXTRACTED_MANIFEST.json`](EXTRACTED_MANIFEST.json)**. Every folder keeps its upstream `LICENSE` file and a local `SOURCE_MANIFEST.json`.
+
+## The precedence order
+
+```text
+Safety & legal  >  AGENTS.md & SKILL-LAW.md  >  rules/*.md  >  evaluation/*.md
+                >  skills/01–07.md  >  plugin/skills · agents · commands  >  extracted 01–07/
+```
 
 ---
 
 <p align="center">
-  <img src="assets/footer-banner.svg" alt="Ultimate-AI-Agent-Skills Footer Banner" width="100%"/>
+  <img src="assets/footer-banner.svg" alt="Ultimate-AI-Agent-Skills — PatchCoder Training Skills" width="100%" />
 </p>

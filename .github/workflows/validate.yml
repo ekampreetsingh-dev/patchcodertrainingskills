@@ -1,0 +1,66 @@
+name: Validate Skill Library
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Validate JSON manifests & trigger paths
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          root = Path(".")
+          for jf in [
+              ".claude-plugin/plugin.json",
+              ".claude-plugin/marketplace.json",
+              "references/keyword-triggers.json",
+              "hooks/hooks.json",
+              "EXTRACTED_MANIFEST.json",
+          ]:
+              json.loads((root / jf).read_text(encoding="utf-8"))
+              print(f"OK JSON: {jf}")
+
+          data = json.loads((root / "references/keyword-triggers.json").read_text(encoding="utf-8"))
+          for cat in data["categories"]:
+              for k in ("role", "command", "plugin_skill", "playbook", "extracted_dir", "examples_dir", "checklist"):
+                  p = root / cat[k]
+                  assert p.exists(), f"Missing {cat['id']}.{k}: {p}"
+              for r in cat["rules"]:
+                  assert (root / r).exists(), f"Missing rule: {r}"
+
+          assert len(list((root / "skills").glob("*.md"))) == 7, "skills/ must contain exactly 7 .md files"
+          assert len(list((root / "plugin/skills").glob("*/SKILL.md"))) == 7, "plugin/skills/ must have 7 SKILL.md"
+          print("All manifest & count checks passed.")
+          PY
+
+      - name: Validate hook Python syntax & self-test trigger
+        run: |
+          python -m py_compile hooks/session-brief.py hooks/keyword-trigger.py hooks/safety-guard.py
+          python hooks/session-brief.py > /dev/null
+          out=$(echo '{"prompt":"build razorpay checkout"}' | python hooks/keyword-trigger.py)
+          echo "$out" | grep -q "06-payment-gateway-integration"
+          echo "Hooks verified."
+
+      - name: Validate animated SVG XML & reduced motion
+        run: |
+          python - <<'PY'
+          import xml.etree.ElementTree as ET
+          from pathlib import Path
+          for svg in sorted(Path("assets").glob("*.svg")):
+              root = ET.parse(svg).getroot()
+              assert "viewBox" in root.attrib, f"Missing viewBox: {svg}"
+              assert "prefers-reduced-motion" in svg.read_text(encoding="utf-8"), f"Missing reduced-motion: {svg}"
+              print(f"OK SVG: {svg}")
+          PY

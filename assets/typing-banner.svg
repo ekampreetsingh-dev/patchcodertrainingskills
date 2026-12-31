@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 54" width="100%" role="img" aria-label="7 verified domains, 30 extracted repos, 3908 real files, one safety guard">
+  <defs>
+    <linearGradient id="tbg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#070D19" stop-opacity="0"/>
+      <stop offset="15%" stop-color="#0C1628" stop-opacity="0.95"/>
+      <stop offset="85%" stop-color="#0C1628" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#070D19" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      @media (prefers-reduced-motion: reduce) {
+        .msg { animation: none !important; opacity: 1 !important; }
+        .msg2, .msg3 { display: none !important; }
+        .caret { animation: none !important; }
+      }
+      .msg { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 16.5px; font-weight: 600; letter-spacing: 0.6px; }
+      .msg1 { animation: cycle1 9s infinite; }
+      .msg2 { animation: cycle2 9s infinite; opacity: 0; }
+      .msg3 { animation: cycle3 9s infinite; opacity: 0; }
+      @keyframes cycle1 {
+        0%, 28% { opacity: 1; transform: translateY(0); }
+        33%, 95% { opacity: 0; transform: translateY(-6px); }
+        100% { opacity: 1; transform: translateY(0); }
+      }
+      @keyframes cycle2 {
+        0%, 31% { opacity: 0; transform: translateY(6px); }
+        36%, 61% { opacity: 1; transform: translateY(0); }
+        66%, 100% { opacity: 0; transform: translateY(-6px); }
+      }
+      @keyframes cycle3 {
+        0%, 64% { opacity: 0; transform: translateY(6px); }
+        69%, 94% { opacity: 1; transform: translateY(0); }
+        100% { opacity: 0; transform: translateY(-6px); }
+      }
+      .caret { animation: blink 1s step-end infinite; }
+      @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0; } }
+    </style>
+  </defs>
+  <rect width="1200" height="54" rx="10" fill="url(#tbg)"/>
+  <g transform="translate(600, 33)" text-anchor="middle">
+    <text class="msg msg1" fill="#5EEAD4">7 specialist roles · 30 extracted repos · one safety guard<tspan class="caret" fill="#38BDF8"> _</tspan></text>
+    <text class="msg msg2" fill="#38BDF8">plan UI/UX before code · verify webhooks · respect voice consent<tspan class="caret" fill="#5EEAD4"> _</tspan></text>
+    <text class="msg msg3" fill="#FBBF24">Claude Code · Codex · Cursor · Antigravity · Gemini CLI · Copilot<tspan class="caret" fill="#5EEAD4"> _</tspan></text>
+  </g>
+</svg>

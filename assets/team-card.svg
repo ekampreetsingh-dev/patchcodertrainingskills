@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 200" width="240" role="img" aria-label="PatchCoder Training Skills — Prime Alpha, Mohit, and Spandan">
+  <defs>
+    <linearGradient id="tcbg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070D19"/>
+      <stop offset="100%" stop-color="#0F1F35"/>
+    </linearGradient>
+    <linearGradient id="tcring" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2DD4BF"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <style>
+      @media (prefers-reduced-motion: reduce) {
+        * { animation: none !important; }
+      }
+    </style>
+  </defs>
+  <rect width="240" height="200" rx="16" fill="url(#tcbg)" stroke="#1E293B" stroke-width="1.5"/>
+  <g transform="translate(120, 82)">
+    <circle r="48" fill="none" stroke="#1E293B" stroke-width="1.5"/>
+    <circle r="48" fill="none" stroke="url(#tcring)" stroke-width="2" stroke-dasharray="18 14">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="18s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="36" fill="#0B1526" stroke="#334155" stroke-width="1.2"/>
+    <text x="0" y="7" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="22" font-weight="800" fill="#5EEAD4">PC</text>
+  </g>
+  <text x="120" y="158" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#F8FAFC">PatchCoder Team</text>
+  <text x="120" y="177" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="9.5" fill="#94A3B8" letter-spacing="0.4">ALPHA · MOHIT · SPANDAN</text>
+</svg>

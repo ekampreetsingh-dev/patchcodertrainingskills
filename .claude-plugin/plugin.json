@@ -29,5 +29,6 @@
     "agentskills"
   ],
   "repository": "https://github.com/ekampreetsingh-dev/patchcodertrainingskills",
-  "homepage": "https://github.com/ekampreetsingh-dev/patchcodertrainingskills/blob/main/USE.md"
+  "homepage": "https://github.com/ekampreetsingh-dev/patchcodertrainingskills/blob/main/USE.md",
+  "icon": "./assets/icon.svg"
 }
