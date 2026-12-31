@@ -1,0 +1,21 @@
+{
+  "category": "04-python-ppt-gen",
+  "folder": "python-pptx",
+  "source_repo": "https://github.com/scanny/python-pptx",
+  "branch": "master",
+  "commit_sha": "278b47b1dedd5b46ee84c286e77cdfb0bf4594be",
+  "extraction_mode": "paths",
+  "subpath_or_filter": [
+    "HISTORY.rst",
+    "pyproject.toml",
+    "requirements.txt",
+    "docs",
+    "src/pptx"
+  ],
+  "license": "MIT",
+  "commercial_flag": "SAFE_COMMERCIAL",
+  "extracted_at": "2026-12-31T08:27:44Z",
+  "file_count": 298,
+  "size_bytes": 2791405,
+  "notes": "Complete python-pptx source + official docs."
+}

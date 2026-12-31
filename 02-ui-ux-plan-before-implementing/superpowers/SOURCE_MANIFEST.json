@@ -1,0 +1,15 @@
+{
+  "category": "02-ui-ux-plan-before-implementing",
+  "folder": "superpowers",
+  "source_repo": "https://github.com/obra/superpowers",
+  "branch": "main",
+  "commit_sha": "522986dabe61efd8bee711a6ffe30df679cf6195",
+  "extraction_mode": "full",
+  "subpath_or_filter": null,
+  "license": "MIT",
+  "commercial_flag": "SAFE_COMMERCIAL",
+  "extracted_at": "2026-12-31T08:21:56Z",
+  "file_count": 239,
+  "size_bytes": 1765502,
+  "notes": "Added from skill_from_mohit_vaishnav.txt (plan-before-code 7-stage framework)."
+}

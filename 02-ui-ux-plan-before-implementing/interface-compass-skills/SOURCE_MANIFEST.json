@@ -1,0 +1,15 @@
+{
+  "category": "02-ui-ux-plan-before-implementing",
+  "folder": "interface-compass-skills",
+  "source_repo": "https://github.com/thanhaq/interface-compass-skills",
+  "branch": "main",
+  "commit_sha": "5692a7ca5f19ae9a5a0eb8bfb461e60ae2bbd421",
+  "extraction_mode": "full",
+  "subpath_or_filter": null,
+  "license": "MIT",
+  "commercial_flag": "SAFE_COMMERCIAL",
+  "extracted_at": "2026-12-31T08:21:56Z",
+  "file_count": 52,
+  "size_bytes": 77216,
+  "notes": "Full 7-skill portable UI/UX workflow pack."
+}

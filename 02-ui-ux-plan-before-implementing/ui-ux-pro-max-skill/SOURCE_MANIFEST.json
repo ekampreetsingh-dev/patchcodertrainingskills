@@ -1,0 +1,15 @@
+{
+  "category": "02-ui-ux-plan-before-implementing",
+  "folder": "ui-ux-pro-max-skill",
+  "source_repo": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+  "branch": "main",
+  "commit_sha": "c5bf3c9af7498dd38ffc0cf74b3c244208d42ea6",
+  "extraction_mode": "full",
+  "subpath_or_filter": null,
+  "license": "MIT",
+  "commercial_flag": "SAFE_COMMERCIAL",
+  "extracted_at": "2026-12-31T08:21:56Z",
+  "file_count": 824,
+  "size_bytes": 24174307,
+  "notes": "Added from skill_from_mohit_vaishnav.txt (Python BM25 design-system dataset & skill)."
+}

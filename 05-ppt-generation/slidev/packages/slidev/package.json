@@ -1,0 +1,170 @@
+{
+  "name": "@slidev/cli",
+  "type": "module",
+  "version": "54.0.0",
+  "description": "Presentation slides for developers",
+  "author": "Anthony Fu <anthonyfu117@hotmail.com>",
+  "license": "MIT",
+  "funding": "https://github.com/sponsors/antfu",
+  "homepage": "https://sli.dev",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/slidevjs/slidev"
+  },
+  "bugs": "https://github.com/slidevjs/slidev/issues",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.mts",
+      "import": "./dist/index.mjs"
+    },
+    "./*": "./*"
+  },
+  "main": "dist/index.mjs",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.mts",
+  "bin": {
+    "slidev": "./bin/slidev.mjs"
+  },
+  "files": [
+    "bin",
+    "dist",
+    "skills",
+    "template.md"
+  ],
+  "engines": {
+    "node": ">=22.22.0"
+  },
+  "scripts": {
+    "build": "tsdown node/index.ts node/cli.ts",
+    "dev": "nr build --watch",
+    "prepublishOnly": "npm run build",
+    "start": "tsx node/cli.ts"
+  },
+  "peerDependencies": {
+    "@slidev/addon-anime": "workspace:^",
+    "@slidev/addon-comark": "workspace:^",
+    "@slidev/addon-katex": "workspace:^",
+    "@slidev/addon-mermaid": "workspace:^",
+    "@slidev/addon-monaco": "workspace:^",
+    "@slidev/addon-twoslash": "workspace:^",
+    "@slidev/addon-typst": "workspace:^",
+    "@slidev/addon-vue-jsx": "workspace:^",
+    "@slidev/addon-vueuse-motion": "workspace:^",
+    "@slidev/export": "workspace:^",
+    "@slidev/mcp": "workspace:^",
+    "playwright-chromium": "^1.10.0",
+    "vite-plugin-pwa": "^1.0.0 || ^2.0.0"
+  },
+  "peerDependenciesMeta": {
+    "@slidev/addon-anime": {
+      "optional": true
+    },
+    "@slidev/addon-comark": {
+      "optional": true
+    },
+    "@slidev/addon-katex": {
+      "optional": true
+    },
+    "@slidev/addon-mermaid": {
+      "optional": true
+    },
+    "@slidev/addon-monaco": {
+      "optional": true
+    },
+    "@slidev/addon-twoslash": {
+      "optional": true
+    },
+    "@slidev/addon-typst": {
+      "optional": true
+    },
+    "@slidev/addon-vue-jsx": {
+      "optional": true
+    },
+    "@slidev/addon-vueuse-motion": {
+      "optional": true
+    },
+    "@slidev/export": {
+      "optional": true
+    },
+    "@slidev/mcp": {
+      "optional": true
+    },
+    "playwright-chromium": {
+      "optional": true
+    },
+    "vite-plugin-pwa": {
+      "optional": true
+    }
+  },
+  "dependencies": {
+    "@antfu/ni": "catalog:prod",
+    "@antfu/utils": "catalog:frontend",
+    "@iconify-json/carbon": "catalog:icons",
+    "@iconify-json/svg-spinners": "catalog:icons",
+    "@shikijs/magic-move": "catalog:frontend",
+    "@slidev/addon-drawing": "workspace:*",
+    "@slidev/addon-plantuml": "workspace:*",
+    "@slidev/addon-pwa": "workspace:*",
+    "@slidev/addon-recording": "workspace:*",
+    "@slidev/client": "workspace:*",
+    "@slidev/parser": "workspace:*",
+    "@slidev/types": "workspace:*",
+    "@unocss/extractor-mdc": "catalog:prod",
+    "@unocss/reset": "catalog:frontend",
+    "@vitejs/plugin-vue": "catalog:prod",
+    "ansis": "catalog:prod",
+    "chokidar": "catalog:prod",
+    "connect": "catalog:prod",
+    "fast-deep-equal": "catalog:prod",
+    "fast-glob": "catalog:prod",
+    "get-port-please": "catalog:prod",
+    "global-directory": "catalog:prod",
+    "is-installed-globally": "catalog:prod",
+    "jiti": "catalog:prod",
+    "lz-string": "catalog:frontend",
+    "magic-string": "catalog:prod",
+    "magic-string-stack": "catalog:prod",
+    "markdown-exit": "catalog:prod",
+    "markdown-it-footnote": "catalog:prod",
+    "markdown-it-github-alerts": "catalog:prod",
+    "mlly": "catalog:prod",
+    "obug": "catalog:prod",
+    "open": "catalog:prod",
+    "pathe": "catalog:prod",
+    "postcss-nested": "catalog:prod",
+    "prompts": "catalog:prod",
+    "public-ip": "catalog:prod",
+    "resolve-global": "catalog:prod",
+    "shiki": "catalog:frontend",
+    "sirv": "catalog:prod",
+    "source-map-js": "catalog:prod",
+    "unhead": "catalog:frontend",
+    "unocss": "catalog:prod",
+    "unplugin-icons": "catalog:prod",
+    "unplugin-vue-components": "catalog:prod",
+    "unplugin-vue-markdown": "catalog:prod",
+    "untun": "catalog:prod",
+    "uqr": "catalog:prod",
+    "verkit": "catalog:prod",
+    "vite": "catalog:prod",
+    "vite-plugin-remote-assets": "catalog:prod",
+    "vite-plugin-static-copy": "catalog:prod",
+    "vite-plugin-vue-server-ref": "catalog:prod",
+    "vitefu": "catalog:prod",
+    "vue": "catalog:frontend",
+    "yaml": "catalog:prod",
+    "yargs": "catalog:prod"
+  },
+  "devDependencies": {
+    "@hedgedoc/markdown-it-plugins": "catalog:prod",
+    "@slidev/addon-anime": "workspace:*",
+    "@slidev/addon-katex": "workspace:*",
+    "@slidev/addon-mermaid": "workspace:*",
+    "@slidev/addon-monaco": "workspace:*",
+    "@slidev/addon-twoslash": "workspace:*",
+    "@slidev/addon-vue-jsx": "workspace:*",
+    "@slidev/addon-vueuse-motion": "workspace:*",
+    "@slidev/export": "workspace:*",
+    "@slidev/mcp": "workspace:*"
+  }
+}

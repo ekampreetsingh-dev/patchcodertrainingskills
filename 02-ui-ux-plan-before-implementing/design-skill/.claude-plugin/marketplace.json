@@ -1,0 +1,15 @@
+{
+  "name": "scanadi-design",
+  "description": "Design tooling for coding agents. Ships the design skill: explore UI as standalone HTML artifacts before building it for real, rooted in your own project's design system.",
+  "owner": {
+    "name": "scanadi",
+    "url": "https://github.com/scanadi"
+  },
+  "plugins": [
+    {
+      "name": "design",
+      "source": "./",
+      "description": "Design UI before you build it — prototypes, wireframes, hi-fi variations, and design-review passes, rooted in your own project's design system via a setup wizard."
+    }
+  ]
+}

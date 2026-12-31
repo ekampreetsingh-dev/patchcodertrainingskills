@@ -1,0 +1,20 @@
+{
+  "category": "04-python-ppt-gen",
+  "folder": "nbconvert",
+  "source_repo": "https://github.com/jupyter/nbconvert",
+  "branch": "main",
+  "commit_sha": "6153a9b20c02dc992f3fcc048ea4c974580b1cb0",
+  "extraction_mode": "paths",
+  "subpath_or_filter": [
+    "pyproject.toml",
+    "docs/source",
+    "share/jupyter/nbconvert/templates/reveal",
+    "nbconvert/exporters/slides.py"
+  ],
+  "license": "BSD-3-Clause",
+  "commercial_flag": "SAFE_COMMERCIAL",
+  "extracted_at": "2026-12-31T08:27:44Z",
+  "file_count": 30,
+  "size_bytes": 230727,
+  "notes": "Reveal.js slide exporter, template, and official nbconvert docs."
+}

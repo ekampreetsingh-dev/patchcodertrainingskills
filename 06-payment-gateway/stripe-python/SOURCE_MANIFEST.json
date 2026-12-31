@@ -1,0 +1,28 @@
+{
+  "category": "06-payment-gateway",
+  "folder": "stripe-python",
+  "source_repo": "https://github.com/stripe/stripe-python",
+  "branch": "master",
+  "commit_sha": "5cf9510ea9185b7de432a446f798707e8fa7d475",
+  "extraction_mode": "paths",
+  "subpath_or_filter": [
+    "pyproject.toml",
+    "CHANGELOG.md",
+    "stripe/_stripe_client.py",
+    "stripe/_webhook.py",
+    "stripe/_event_notification_handler.py",
+    "stripe/_payment_intent_service.py",
+    "stripe/_checkout_service.py",
+    "stripe/_refund_service.py",
+    "stripe/_subscription_service.py",
+    "stripe/checkout",
+    "stripe/billing",
+    "stripe/v2"
+  ],
+  "license": "MIT",
+  "commercial_flag": "SAFE_COMMERCIAL",
+  "extracted_at": "2026-12-31T08:27:44Z",
+  "file_count": 123,
+  "size_bytes": 1992121,
+  "notes": "Core StripeClient, v1/v2 webhook verification, checkout, billing, and refund modules."
+}

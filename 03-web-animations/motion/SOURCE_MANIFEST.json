@@ -1,0 +1,25 @@
+{
+  "category": "03-web-animations",
+  "folder": "motion",
+  "source_repo": "https://github.com/motiondivision/motion",
+  "branch": "main",
+  "commit_sha": "4a149e2eb8cefef2336191655e98ad809673872d",
+  "extraction_mode": "paths",
+  "subpath_or_filter": [
+    ".agents",
+    ".claude",
+    ".cursorrules",
+    "package.json",
+    "packages/motion/package.json",
+    "packages/motion/README.md",
+    "packages/framer-motion/package.json",
+    "packages/framer-motion/README.md",
+    "plans"
+  ],
+  "license": "MIT",
+  "commercial_flag": "SAFE_COMMERCIAL",
+  "extracted_at": "2026-12-31T08:21:56Z",
+  "file_count": 164,
+  "size_bytes": 1472107,
+  "notes": "Core Motion monorepo metadata, agent rules, and package guides (full monorepo tests/dev excluded)."
+}

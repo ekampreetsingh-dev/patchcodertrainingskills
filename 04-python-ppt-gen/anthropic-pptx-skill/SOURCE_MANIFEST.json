@@ -1,0 +1,15 @@
+{
+  "category": "04-python-ppt-gen",
+  "folder": "anthropic-pptx-skill",
+  "source_repo": "https://github.com/anthropics/skills",
+  "branch": "main",
+  "commit_sha": "719bc4d770751e89b8937629f83a2f87bcdef070",
+  "extraction_mode": "subpath",
+  "subpath_or_filter": "skills/pptx",
+  "license": "Apache-2.0",
+  "commercial_flag": "SAFE_COMMERCIAL",
+  "extracted_at": "2026-12-31T08:27:44Z",
+  "file_count": 58,
+  "size_bytes": 1224751,
+  "notes": "Official skills/pptx subfolder (Python/OOXML scripts, validate.py, SKILL.md, LICENSE.txt)."
+}

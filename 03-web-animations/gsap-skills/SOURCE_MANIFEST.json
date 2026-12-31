@@ -1,0 +1,15 @@
+{
+  "category": "03-web-animations",
+  "folder": "gsap-skills",
+  "source_repo": "https://github.com/greensock/gsap-skills",
+  "branch": "main",
+  "commit_sha": "aed9cfd3277740755f6bfc1155c7aa645403b760",
+  "extraction_mode": "full",
+  "subpath_or_filter": null,
+  "license": "MIT",
+  "commercial_flag": "SAFE_COMMERCIAL",
+  "extracted_at": "2026-12-31T08:21:56Z",
+  "file_count": 44,
+  "size_bytes": 148324,
+  "notes": "Official GreenSock AI skills (shared across skills/03 and Mohit's list)."
+}

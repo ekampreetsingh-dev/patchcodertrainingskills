@@ -1,5 +1,7 @@
 # Ultimate-AI-Agent-Skills
 
+> **Branch `feat/extracted-agent-skills` — Extracted Source Library:** This branch includes the actual extracted files across all **7 category folders** (`30` entries, `3,908` files, `77.69 MB`), combining the original `skills/01–07.md` repositories, `skill_from_mohit_vaishnav.txt`, and the active `idiap/coqui-ai-TTS` fork — each with its own `SOURCE_MANIFEST.json` and preserved `LICENSE` files. Start at **[EXTRACTED_REPOS_INDEX.md](EXTRACTED_REPOS_INDEX.md)** or **[EXTRACTED_MANIFEST.json](EXTRACTED_MANIFEST.json)**. *(The `main` branch holds the clean documentation-only library.)*
+
 > **An advanced, curated AI agent skill library covering image generation, UI/UX planning, web animations, PowerPoint automation, payment integration, and multilingual subtitles and dubbing.**
 
 [![Skill Categories](https://img.shields.io/badge/Skill%20Categories-7-0F766E)](skills/)

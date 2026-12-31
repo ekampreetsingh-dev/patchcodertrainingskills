@@ -1,0 +1,25 @@
+{
+  "category": "01-high-quality-image-generation",
+  "folder": "ComfyUI",
+  "source_repo": "https://github.com/Comfy-Org/ComfyUI",
+  "branch": "master",
+  "commit_sha": "efec4b05cdedf766eaa4cb76135dc22fc35a6a48",
+  "extraction_mode": "paths",
+  "subpath_or_filter": [
+    "docs",
+    "script_examples",
+    "blueprints",
+    "openapi.yaml",
+    "default_workflow.json",
+    "QUANTIZATION.md",
+    "requirements.txt",
+    "agent_requirements.txt",
+    "extra_model_paths.yaml.example"
+  ],
+  "license": "GPL-3.0",
+  "commercial_flag": "GPL_COPYLEFT_REVIEW",
+  "extracted_at": "2026-12-31T08:21:56Z",
+  "file_count": 147,
+  "size_bytes": 6171718,
+  "notes": "Selective docs/OpenAPI/examples extraction (full server repo excluded to avoid bloat; check custom nodes & model weights separately)."
+}
