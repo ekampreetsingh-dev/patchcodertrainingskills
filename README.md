@@ -11,12 +11,12 @@
 [![Verified Date](https://img.shields.io/badge/API%20Verified-2026--12--30-334155?style=for-the-badge)](RESEARCH_METHODOLOGY.md)
 
 <p>
+  <b><a href="USE.md">🚀 Plug Into Any AI / IDE</a></b> •
+  <b><a href="AGENTS.md">📜 AGENTS.md</a></b> •
   <b><a href="#-seven-skill-categories">Explore Skills</a></b> •
   <b><a href="EXTRACTED_REPOS_INDEX.md">Extracted Repos (3,908 files)</a></b> •
-  <b><a href="#-progressive-disclosure-architecture">Architecture</a></b> •
-  <b><a href="docs/agent-integration-guide.md">Agent Integration</a></b> •
-  <b><a href="docs/security-and-licensing.md">Security &amp; Licensing</a></b> •
-  <b><a href="Ultimate_AI_Agent_Skills_Research_Report.docx">Research Report (.docx)</a></b>
+  <b><a href="rules/keyword-triggers.md">⚡ Triggers</a></b> •
+  <b><a href="Ultimate_AI_Agent_Skills_Research_Report.docx">Report (.docx)</a></b>
 </p>
 
 </div>
@@ -108,6 +108,27 @@ patchcodertrainingskills/ (main)
 ```
 
 </details>
+
+<img src="assets/section-divider.svg" alt="" width="100%"/>
+
+## 🔌 Plug Into Any AI Agent or IDE *(NingX-Style Discovery Format)*
+
+Structured for zero-friction auto-discovery across **Claude Code, Codex, Cursor, Antigravity, Gemini CLI, Windsurf, Copilot, and custom RAG/MCP harnesses** — see full copy-paste setup in **[`USE.md`](USE.md)**.
+
+| Entry Point | Purpose |
+| --- | --- |
+| [`AGENTS.md`](AGENTS.md) / [`CLAUDE.md`](CLAUDE.md) | Master cross-harness constitution read automatically by coding agents & IDEs |
+| [`.claude-plugin/`](.claude-plugin/plugin.json) | Claude Code plugin & marketplace manifests pointing to `plugin/skills/` |
+| [`rules/keyword-triggers.md`](rules/keyword-triggers.md) | Human/agent-readable prompt keyword → skill routing map |
+| [`references/keyword-triggers.json`](references/keyword-triggers.json) | Machine-readable JSON router for custom agents, hooks & RAG pipelines |
+| [`agents/`](agents/) · [`commands/`](commands/) | 7 single-lane specialist role cards + 7 reusable slash-style workflow commands |
+| [`plugin/skills/*/SKILL.md`](plugin/skills/) | 7 `agentskills.io` YAML-frontmatter wrappers linking directly to `skills/01–07.md` & `01–07/` extracted folders |
+
+```text
+# Claude Code quick install
+/plugin marketplace add ekampreetsingh-dev/patchcodertrainingskills
+/plugin install ultimate-ai-agent-skills@patchcoder-skills
+```
 
 <img src="assets/section-divider.svg" alt="" width="100%"/>
 

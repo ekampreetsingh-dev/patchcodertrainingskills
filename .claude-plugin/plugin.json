@@ -1,0 +1,33 @@
+{
+  "name": "ultimate-ai-agent-skills",
+  "version": "1.0.0",
+  "description": "Curated, verified multi-capability AI agent skill library covering image generation, UI/UX planning-first design, 60fps web animations, Python & advanced presentations, secure Razorpay/Stripe payments, and 12-step multilingual subtitles & auto-dubbing.",
+  "author": {
+    "name": "Prime Alpha, Mohit, and Spandan"
+  },
+  "license": "MIT",
+  "skills": "./plugin/skills/",
+  "keywords": [
+    "ai-agent-skills",
+    "image-generation",
+    "comfyui",
+    "diffusers",
+    "ui-ux-planning",
+    "web-animations",
+    "gsap",
+    "motion",
+    "lenis",
+    "python-pptx",
+    "pptxgenjs",
+    "slidev",
+    "razorpay",
+    "stripe",
+    "mcp",
+    "whisperx",
+    "subtitles",
+    "dubbing",
+    "agentskills"
+  ],
+  "repository": "https://github.com/ekampreetsingh-dev/patchcodertrainingskills",
+  "homepage": "https://github.com/ekampreetsingh-dev/patchcodertrainingskills/blob/main/USE.md"
+}

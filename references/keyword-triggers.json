@@ -1,0 +1,135 @@
+{
+  "version": "1.0.0",
+  "description": "Machine-readable keyword trigger map for Ultimate-AI-Agent-Skills (modeled on NingX-EnggTeam). Canonical source for intent routers, IDE rules, Claude Code plugins, and RAG pipelines.",
+  "constitution": "AGENTS.md",
+  "usage_guide": "USE.md",
+  "extracted_manifest": "EXTRACTED_MANIFEST.json",
+  "categories": [
+    {
+      "id": "01-image-generation",
+      "role": "agents/image-director.md",
+      "command": "commands/generate-image.md",
+      "plugin_skill": "plugin/skills/image-generation/SKILL.md",
+      "playbook": "skills/01-image-generation.md",
+      "extracted_dir": "01-high-quality-image-generation",
+      "examples_dir": "examples/image-generation",
+      "checklist": "evaluation/image-quality-checklist.md",
+      "rules": ["rules/human-approval-gates.md", "rules/licensing-and-consent.md"],
+      "keywords": [
+        "image generation", "generate image", "ai image", "create image", "render image",
+        "comfyui", "comfy", "diffusers", "stable diffusion", "flux", "lora", "controlnet",
+        "inpaint", "outpaint", "upscale", "upscaler", "img2img", "txt2img", "text to image",
+        "image edit", "image editing", "banana-claude", "gemini image", "nano banana",
+        "ideogram", "krea", "anima", "qwen image", "comfy-agent-tools", "imagegen-skills",
+        "hero image", "product photo", "poster design", "photo banao", "image banao"
+      ]
+    },
+    {
+      "id": "02-ui-ux-planning",
+      "role": "agents/ui-ux-architect.md",
+      "command": "commands/plan-ui.md",
+      "plugin_skill": "plugin/skills/ui-ux-planning/SKILL.md",
+      "playbook": "skills/02-ui-ux-planning.md",
+      "extracted_dir": "02-ui-ux-plan-before-implementing",
+      "examples_dir": "examples/ui-ux",
+      "checklist": "evaluation/ui-ux-quality-checklist.md",
+      "rules": ["rules/ui-ux-plan-first.md", "rules/human-approval-gates.md", "rules/motion-and-a11y.md"],
+      "keywords": [
+        "website", "web site", "webpage", "web page", "landing page", "homepage",
+        "web app", "webapp", "dashboard", "admin panel", "portfolio", "frontend",
+        "ui", "ux", "ui/ux", "user interface", "web design", "redesign", "wireframe",
+        "mockup", "prototype", "information architecture", "user flow", "design tokens",
+        "design system", "design-skill", "interface-compass", "superpowers", "brainstorming",
+        "ui-ux-pro-max", "impeccable", "plan before coding", "anti-slop", "accessibility",
+        "wcag", "responsive layout", "website banao", "ui banao", "design banao"
+      ]
+    },
+    {
+      "id": "03-web-animations",
+      "role": "agents/motion-engineer.md",
+      "command": "commands/animate-ui.md",
+      "plugin_skill": "plugin/skills/web-animations/SKILL.md",
+      "playbook": "skills/03-web-animations.md",
+      "extracted_dir": "03-web-animations",
+      "examples_dir": "examples/animations",
+      "checklist": "evaluation/animation-quality-checklist.md",
+      "rules": ["rules/motion-and-a11y.md"],
+      "keywords": [
+        "animation", "animations", "animate", "web animation", "gsap", "greensock",
+        "scrolltrigger", "scroll trigger", "timeline", "splittext", "morphsvg", "flip",
+        "motion", "framer motion", "motion/react", "animatepresence", "layoutid",
+        "spring physics", "lenis", "smooth scroll", "parallax", "scrollytelling",
+        "micro-interaction", "microinteraction", "page transition", "60fps", "60 fps",
+        "janky", "prefers-reduced-motion", "reduced motion", "emilkowalski", "motion-ai-kit"
+      ]
+    },
+    {
+      "id": "04-python-ppt-generation",
+      "role": "agents/python-deck-engineer.md",
+      "command": "commands/build-py-deck.md",
+      "plugin_skill": "plugin/skills/python-ppt-gen/SKILL.md",
+      "playbook": "skills/04-python-ppt-generation.md",
+      "extracted_dir": "04-python-ppt-gen",
+      "examples_dir": "examples/presentations",
+      "checklist": "evaluation/presentation-quality-checklist.md",
+      "rules": ["rules/human-approval-gates.md"],
+      "keywords": [
+        "python-pptx", "python ppt", "python powerpoint", "ooxml", "pptx template",
+        "fill pptx", "edit pptx", "extract pptx", "slide_text", "add_slide", "validate.py",
+        "nbconvert", "jupyter slides", "ipynb slides", "revealjs", "reveal.js",
+        "automated slides", "report deck python"
+      ]
+    },
+    {
+      "id": "05-advanced-presentation-generation",
+      "role": "agents/presentation-director.md",
+      "command": "commands/build-pro-deck.md",
+      "plugin_skill": "plugin/skills/advanced-presentations/SKILL.md",
+      "playbook": "skills/05-advanced-presentation-generation.md",
+      "extracted_dir": "05-ppt-generation",
+      "examples_dir": "examples/presentations",
+      "checklist": "evaluation/presentation-quality-checklist.md",
+      "rules": ["rules/human-approval-gates.md"],
+      "keywords": [
+        "pptx", "powerpoint", "presentation", "pitch deck", "slide deck", "slides",
+        "keynote", "investor deck", "board deck", "pptxgenjs", "slidev", "apply_theme",
+        "speaker notes", "deck design", "presentation banao", "ppt banao", "slides banao"
+      ]
+    },
+    {
+      "id": "06-payment-gateway-integration",
+      "role": "agents/payment-security-engineer.md",
+      "command": "commands/integrate-payments.md",
+      "plugin_skill": "plugin/skills/payment-gateway/SKILL.md",
+      "playbook": "skills/06-payment-gateway-integration.md",
+      "extracted_dir": "06-payment-gateway",
+      "examples_dir": "examples/payments",
+      "checklist": "evaluation/payment-security-checklist.md",
+      "rules": ["rules/payment-security.md", "rules/human-approval-gates.md"],
+      "keywords": [
+        "payment", "payments", "payment gateway", "checkout", "razorpay", "stripe",
+        "stripeclient", "webhook", "webhook signature", "hmac", "refund", "refunds",
+        "subscription", "billing", "upi", "payment link", "qr code payment", "payout",
+        "settlement", "idempotency", "razorpay mcp", "payment integration", "payment lagao"
+      ]
+    },
+    {
+      "id": "07-subtitles-and-auto-dubbing",
+      "role": "agents/media-dubbing-engineer.md",
+      "command": "commands/dub-video.md",
+      "plugin_skill": "plugin/skills/subtitles-auto-dubbing/SKILL.md",
+      "playbook": "skills/07-subtitles-and-auto-dubbing.md",
+      "extracted_dir": "07-subtitles-autodubbing-user-choice",
+      "examples_dir": "examples/dubbing",
+      "checklist": "evaluation/dubbing-quality-checklist.md",
+      "rules": ["rules/licensing-and-consent.md", "rules/human-approval-gates.md"],
+      "keywords": [
+        "subtitle", "subtitles", "captions", "srt", "vtt", "transcribe", "transcription",
+        "diarization", "diarize", "speaker identification", "whisperx", "whisper",
+        "dub", "dubbing", "auto dub", "auto-dubbing", "voice clone", "voice cloning",
+        "translate video", "seamless", "seamlessm4t", "coqui", "coqui-tts", "xtts",
+        "tts", "text to speech", "multilingual video", "dubbing karo", "subtitle banao"
+      ]
+    }
+  ]
+}
