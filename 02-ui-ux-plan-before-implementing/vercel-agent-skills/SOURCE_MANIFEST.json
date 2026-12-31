@@ -1,0 +1,15 @@
+{
+  "category": "02-ui-ux-plan-before-implementing",
+  "folder": "vercel-agent-skills",
+  "source_repo": "https://github.com/vercel-labs/agent-skills",
+  "branch": "main",
+  "commit_sha": "18e8440f8e9eebe072fe1617bf19af957e942a97",
+  "extraction_mode": "full",
+  "subpath_or_filter": null,
+  "license": "Check per-skill LICENSE",
+  "commercial_flag": "CHECK_SUBFOLDER_LICENSE",
+  "extracted_at": "2026-12-31T11:15:51Z",
+  "file_count": 440,
+  "size_bytes": 7764226,
+  "notes": "Wave 2 (web deep-dive): official Vercel Labs agent skills (web-design-guidelines, React/Next.js perf, deploy)."
+}

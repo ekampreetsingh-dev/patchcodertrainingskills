@@ -1,0 +1,22 @@
+{
+  "category": "08-agent-core-skills-mcp-and-evals",
+  "folder": "promptfoo",
+  "source_repo": "https://github.com/promptfoo/promptfoo",
+  "branch": "main",
+  "commit_sha": "bf22ee9a08e8c25be5e89d33b63a2e9792b49918",
+  "extraction_mode": "paths",
+  "subpath_or_filter": [
+    "site/docs/red-team",
+    "site/docs/guides/evaluate-rag.md",
+    "examples/agent-evaluation",
+    "examples/simple-cli",
+    "AGENTS.md",
+    "CLAUDE.md"
+  ],
+  "license": "MIT",
+  "commercial_flag": "SAFE_COMMERCIAL",
+  "extracted_at": "2026-12-31T11:15:51Z",
+  "file_count": 160,
+  "size_bytes": 914929,
+  "notes": "Wave 2 (web deep-dive): sparse-extracted Promptfoo eval/RAG/red-teaming docs & examples (full 885 MB repo excluded)."
+}

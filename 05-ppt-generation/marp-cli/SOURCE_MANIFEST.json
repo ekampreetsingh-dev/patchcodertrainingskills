@@ -1,0 +1,19 @@
+{
+  "category": "05-ppt-generation",
+  "folder": "marp-cli",
+  "source_repo": "https://github.com/marp-team/marp-cli",
+  "branch": "main",
+  "commit_sha": "95a1c51dd69d2c2d58624204cab27e981bd013d3",
+  "extraction_mode": "paths",
+  "subpath_or_filter": [
+    "docs",
+    "package.json",
+    "src/converter.ts"
+  ],
+  "license": "MIT",
+  "commercial_flag": "SAFE_COMMERCIAL",
+  "extracted_at": "2026-12-31T11:15:51Z",
+  "file_count": 46,
+  "size_bytes": 6931773,
+  "notes": "Wave 2 (web deep-dive): Marp CLI docs & converter reference (Markdown -> PPTX / PDF / HTML slides)."
+}

@@ -5,14 +5,14 @@
   },
   "metadata": {
     "description": "Ultimate-AI-Agent-Skills — 7 specialized domains, 21 verified primary repos (+ Mohit's list & idiap/coqui-ai-TTS extracted), 7 specialist roles, 7 workflow commands, mandatory keyword triggers, and 6 QA checklists.",
-    "version": "1.0.0"
+    "version": "1.1.0"
   },
   "plugins": [
     {
       "name": "ultimate-ai-agent-skills",
       "source": "./",
       "description": "Multi-capability AI agent skill library: image generation, UI/UX plan-first, 60fps web animations, Python & advanced PPT generation, Razorpay/Stripe payment security, and user-controlled multilingual subtitles & dubbing.",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "author": {
         "name": "Prime Alpha, Mohit, and Spandan"
       },

@@ -1,0 +1,15 @@
+{
+  "category": "07-subtitles-autodubbing-user-choice",
+  "folder": "chatterbox",
+  "source_repo": "https://github.com/resemble-ai/chatterbox",
+  "branch": "master",
+  "commit_sha": "cc812d31d4a9b05452a1b906b086f5417a4cbd4a",
+  "extraction_mode": "full",
+  "subpath_or_filter": null,
+  "license": "MIT",
+  "commercial_flag": "SAFE_COMMERCIAL",
+  "extracted_at": "2026-12-31T11:15:51Z",
+  "file_count": 68,
+  "size_bytes": 1904224,
+  "notes": "Wave 2 (web deep-dive): MIT-licensed expressive zero-shot multilingual voice cloning (verify any bundled prompt audio separately; always require speaker consent!)."
+}

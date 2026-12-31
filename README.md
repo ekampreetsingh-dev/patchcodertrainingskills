@@ -6,10 +6,10 @@
 
 <br />
 
-[![Version](https://img.shields.io/badge/version-1.0.0-0D9488?style=for-the-badge&labelColor=070D19)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-1.1.0-0D9488?style=for-the-badge&labelColor=070D19)](CHANGELOG.md)
 [![Agents](https://img.shields.io/badge/roles-7-0284C7?style=for-the-badge&labelColor=070D19)](agents/)
-[![Extracted Repos](https://img.shields.io/badge/extracted%20repos-30-6366F1?style=for-the-badge&labelColor=070D19)](EXTRACTED_REPOS_INDEX.md)
-[![Files](https://img.shields.io/badge/real%20files-3%2C908-38BDF8?style=for-the-badge&labelColor=070D19)](EXTRACTED_MANIFEST.json)
+[![Extracted Repos](https://img.shields.io/badge/extracted%20repos-44-6366F1?style=for-the-badge&labelColor=070D19)](EXTRACTED_REPOS_INDEX.md)
+[![Files](https://img.shields.io/badge/real%20files-7%2C351-38BDF8?style=for-the-badge&labelColor=070D19)](EXTRACTED_MANIFEST.json)
 [![CI](https://img.shields.io/badge/CI-validated-10B981?style=for-the-badge&labelColor=070D19)](.github/workflows/validate.yml)
 [![License](https://img.shields.io/badge/docs%20license-MIT-F59E0B?style=for-the-badge&labelColor=070D19)](LICENSE)
 
@@ -37,7 +37,7 @@
 
 ### A multi-capability skill library for AI coding agents &amp; IDEs
 
-Seven specialist roles. Seven live-verified playbooks covering **21 primary GitHub repositories** plus **30 extracted upstream entries (`3,908` real files, `77.69 MB`)** including Mohit Vaishnav's curated list and the active `idiap/coqui-ai-TTS` fork. Seven rule files. Keyword triggers that load the right skill automatically from the prompt. Three pure-Python hooks including a write-time safety guard that blocks live secrets and hard violations before they land on disk.
+Seven specialist roles. Seven live-verified playbooks covering **21 primary GitHub repositories** plus **44 extracted upstream entries (`7,351` real files, `121.80 MB`) across 8 folders** — including Mohit Vaishnav's curated list, commercial-safe open TTS (`kokoro`, `chatterbox`), official `stripe/ai` MCP, `remotion-dev/skills`, `vercel-labs/agent-skills`, `addyosmani/agent-skills`, Playwright MCP/CLI, Promptfoo, and Inspect AI. Seven rule files. Keyword triggers. Three pure-Python hooks including a write-time safety guard.
 
 The point is not to list links. **The point is to make an AI agent plan first, execute safely, verify every output, and refuse to ship slop or unsafe code.**
 
@@ -185,14 +185,16 @@ examples/                       runnable/template examples across all 6 domains
 assets/                         15 GitHub-native animated SVGs (prefers-reduced-motion safe)
 
 01-high-quality-image-generation/      6 extracted repos (542 files)
-02-ui-ux-plan-before-implementing/     6 extracted repos (1,874 files)
-03-web-animations/                     5 extracted repos (375 files)
+02-ui-ux-plan-before-implementing/     8 extracted repos (2,620 files — incl. vercel & addyosmani)
+03-web-animations/                     6 extracted repos (642 files — incl. remotion-skills)
 04-python-ppt-gen/                     3 extracted repos (386 files)
-05-ppt-generation/                     3 extracted repos (117 files)
-06-payment-gateway/                    3 extracted repos (465 files)
-07-subtitles-autodubbing-user-choice/  4 extracted repos (149 files)
-EXTRACTED_REPOS_INDEX.md               human index of all 30 extracted entries
+05-ppt-generation/                     4 extracted repos (163 files — incl. marp-cli)
+06-payment-gateway/                    4 extracted repos (835 files — incl. stripe/ai MCP)
+07-subtitles-autodubbing-user-choice/  6 extracted repos (239 files — incl. kokoro & chatterbox)
+08-agent-core-skills-mcp-and-evals/    7 extracted repos (1,924 files — specs, CLI, Playwright, evals)
+EXTRACTED_REPOS_INDEX.md               human index of all 44 extracted entries
 EXTRACTED_MANIFEST.json                machine-readable catalog for agent training
+docs/agent-core-evals-and-commercial-tts.md   Wave 2 deep-dive & commercial TTS guide
 Ultimate_AI_Agent_Skills_Research_Report.docx   executive research report
 ```
 
@@ -246,7 +248,7 @@ Full step-by-step instructions: **[`USE.md`](USE.md)**.
 
 ## Extracted repositories
 
-All **30 extracted entries (`3,908` files, `77.69 MB`)** are indexed with exact commit SHAs, extraction modes, file counts, and commercial-use flags in **[`EXTRACTED_REPOS_INDEX.md`](EXTRACTED_REPOS_INDEX.md)** and **[`EXTRACTED_MANIFEST.json`](EXTRACTED_MANIFEST.json)**. Every folder keeps its upstream `LICENSE` file and a local `SOURCE_MANIFEST.json`.
+All **44 extracted entries (`7,351` files, `121.80 MB`)** across **8 folders** are indexed with exact commit SHAs, extraction modes, file counts, and commercial-use flags in **[`EXTRACTED_REPOS_INDEX.md`](EXTRACTED_REPOS_INDEX.md)**, **[`docs/agent-core-evals-and-commercial-tts.md`](docs/agent-core-evals-and-commercial-tts.md)**, and **[`EXTRACTED_MANIFEST.json`](EXTRACTED_MANIFEST.json)**. Every folder keeps its upstream `LICENSE` file and a local `SOURCE_MANIFEST.json`.
 
 ## The precedence order
 

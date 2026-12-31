@@ -1,0 +1,15 @@
+{
+  "category": "03-web-animations",
+  "folder": "remotion-skills",
+  "source_repo": "https://github.com/remotion-dev/skills",
+  "branch": "main",
+  "commit_sha": "82b4a2d87e24bab5384976b91a8aa2ed3da4162a",
+  "extraction_mode": "full",
+  "subpath_or_filter": null,
+  "license": "NOASSERTION (check LICENSE)",
+  "commercial_flag": "CHECK_UPSTREAM_TERMS",
+  "extracted_at": "2026-12-31T11:15:51Z",
+  "file_count": 267,
+  "size_bytes": 959336,
+  "notes": "Wave 2 (web deep-dive): official Remotion React programmatic video & motion-graphics skills."
+}

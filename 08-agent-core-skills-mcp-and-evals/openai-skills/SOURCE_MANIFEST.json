@@ -1,0 +1,15 @@
+{
+  "category": "08-agent-core-skills-mcp-and-evals",
+  "folder": "openai-skills",
+  "source_repo": "https://github.com/openai/skills",
+  "branch": "main",
+  "commit_sha": "49f948faa9258a0c61caceaf225e179651397431",
+  "extraction_mode": "full",
+  "subpath_or_filter": null,
+  "license": "Check per-skill LICENSE",
+  "commercial_flag": "CHECK_SUBFOLDER_LICENSE",
+  "extracted_at": "2026-12-31T11:15:51Z",
+  "file_count": 783,
+  "size_bytes": 4718187,
+  "notes": "Wave 2 (web deep-dive): official OpenAI Codex skills catalog & reference implementations."
+}

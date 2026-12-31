@@ -1,0 +1,15 @@
+{
+  "category": "08-agent-core-skills-mcp-and-evals",
+  "folder": "vercel-skills-cli",
+  "source_repo": "https://github.com/vercel-labs/skills",
+  "branch": "main",
+  "commit_sha": "d39719a60cc463f507bec94c362b15b2bdd08a4e",
+  "extraction_mode": "full",
+  "subpath_or_filter": null,
+  "license": "MIT",
+  "commercial_flag": "SAFE_COMMERCIAL",
+  "extracted_at": "2026-12-31T11:15:51Z",
+  "file_count": 436,
+  "size_bytes": 2946074,
+  "notes": "Wave 2 (web deep-dive): official npx skills / skills.sh CLI package manager for AI agents."
+}

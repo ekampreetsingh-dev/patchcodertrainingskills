@@ -1,0 +1,15 @@
+{
+  "category": "08-agent-core-skills-mcp-and-evals",
+  "folder": "playwright-cli",
+  "source_repo": "https://github.com/microsoft/playwright-cli",
+  "branch": "main",
+  "commit_sha": "030f1f2d2e9462631507ec8a4957d79d5f9ae5c5",
+  "extraction_mode": "full",
+  "subpath_or_filter": null,
+  "license": "Apache-2.0",
+  "commercial_flag": "SAFE_COMMERCIAL",
+  "extracted_at": "2026-12-31T11:15:51Z",
+  "file_count": 36,
+  "size_bytes": 184494,
+  "notes": "Wave 2 (web deep-dive): token-efficient Playwright CLI + Agent Skills for coding agents."
+}

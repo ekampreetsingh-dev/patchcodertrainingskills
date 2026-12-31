@@ -1,0 +1,15 @@
+{
+  "category": "08-agent-core-skills-mcp-and-evals",
+  "folder": "playwright-mcp",
+  "source_repo": "https://github.com/microsoft/playwright-mcp",
+  "branch": "main",
+  "commit_sha": "75f4181ec2bb2517c8483f28540f4d7805a589e8",
+  "extraction_mode": "full",
+  "subpath_or_filter": null,
+  "license": "Apache-2.0",
+  "commercial_flag": "SAFE_COMMERCIAL",
+  "extracted_at": "2026-12-31T11:15:51Z",
+  "file_count": 46,
+  "size_bytes": 252401,
+  "notes": "Wave 2 (web deep-dive): official Microsoft Playwright MCP server (accessibility-tree browser automation & QA)."
+}

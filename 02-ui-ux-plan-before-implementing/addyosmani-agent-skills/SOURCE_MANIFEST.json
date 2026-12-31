@@ -1,0 +1,15 @@
+{
+  "category": "02-ui-ux-plan-before-implementing",
+  "folder": "addyosmani-agent-skills",
+  "source_repo": "https://github.com/addyosmani/agent-skills",
+  "branch": "main",
+  "commit_sha": "abeb209c43eb9fff62ab078d48c16d8d11d6257c",
+  "extraction_mode": "full",
+  "subpath_or_filter": null,
+  "license": "MIT",
+  "commercial_flag": "SAFE_COMMERCIAL",
+  "extracted_at": "2026-12-31T11:15:51Z",
+  "file_count": 306,
+  "size_bytes": 1566190,
+  "notes": "Wave 2 (web deep-dive): Addy Osmani's production engineering skills (code-review-and-quality, TDD, requirements gathering; 127.6k stars)."
+}

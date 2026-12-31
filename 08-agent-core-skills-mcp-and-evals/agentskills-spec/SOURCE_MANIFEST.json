@@ -1,0 +1,15 @@
+{
+  "category": "08-agent-core-skills-mcp-and-evals",
+  "folder": "agentskills-spec",
+  "source_repo": "https://github.com/agentskills/agentskills",
+  "branch": "main",
+  "commit_sha": "83021e2be457a9b6679148719c1f6074f0ad975e",
+  "extraction_mode": "full",
+  "subpath_or_filter": null,
+  "license": "Apache-2.0",
+  "commercial_flag": "SAFE_COMMERCIAL",
+  "extracted_at": "2026-12-31T11:15:51Z",
+  "file_count": 142,
+  "size_bytes": 1695643,
+  "notes": "Wave 2 (web deep-dive): official open Agent Skills (SKILL.md) specification & docs (agentskills.io)."
+}

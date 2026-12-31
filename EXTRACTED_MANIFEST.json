@@ -215,6 +215,36 @@
         "file_count": 252,
         "size_bytes": 8452822,
         "notes": "Added from skill_from_mohit_vaishnav.txt (UI/UX shape/critique/polish skills & docs; heavy Rust/demo assets excluded via sparse checkout)."
+      },
+      {
+        "category": "02-ui-ux-plan-before-implementing",
+        "folder": "vercel-agent-skills",
+        "source_repo": "https://github.com/vercel-labs/agent-skills",
+        "branch": "main",
+        "commit_sha": "18e8440f8e9eebe072fe1617bf19af957e942a97",
+        "extraction_mode": "full",
+        "subpath_or_filter": null,
+        "license": "Check per-skill LICENSE",
+        "commercial_flag": "CHECK_SUBFOLDER_LICENSE",
+        "extracted_at": "2026-12-31T11:15:51Z",
+        "file_count": 440,
+        "size_bytes": 7764226,
+        "notes": "Wave 2 (web deep-dive): official Vercel Labs agent skills (web-design-guidelines, React/Next.js perf, deploy)."
+      },
+      {
+        "category": "02-ui-ux-plan-before-implementing",
+        "folder": "addyosmani-agent-skills",
+        "source_repo": "https://github.com/addyosmani/agent-skills",
+        "branch": "main",
+        "commit_sha": "abeb209c43eb9fff62ab078d48c16d8d11d6257c",
+        "extraction_mode": "full",
+        "subpath_or_filter": null,
+        "license": "MIT",
+        "commercial_flag": "SAFE_COMMERCIAL",
+        "extracted_at": "2026-12-31T11:15:51Z",
+        "file_count": 306,
+        "size_bytes": 1566190,
+        "notes": "Wave 2 (web deep-dive): Addy Osmani's production engineering skills (code-review-and-quality, TDD, requirements gathering; 127.6k stars)."
       }
     ],
     "03-web-animations": [
@@ -310,6 +340,21 @@
         "file_count": 48,
         "size_bytes": 403955,
         "notes": "Added from skill_from_mohit_vaishnav.txt (official Motion AI Kit / MCP)."
+      },
+      {
+        "category": "03-web-animations",
+        "folder": "remotion-skills",
+        "source_repo": "https://github.com/remotion-dev/skills",
+        "branch": "main",
+        "commit_sha": "82b4a2d87e24bab5384976b91a8aa2ed3da4162a",
+        "extraction_mode": "full",
+        "subpath_or_filter": null,
+        "license": "NOASSERTION (check LICENSE)",
+        "commercial_flag": "CHECK_UPSTREAM_TERMS",
+        "extracted_at": "2026-12-31T11:15:51Z",
+        "file_count": 267,
+        "size_bytes": 959336,
+        "notes": "Wave 2 (web deep-dive): official Remotion React programmatic video & motion-graphics skills."
       }
     ],
     "04-python-ppt-gen": [
@@ -428,6 +473,25 @@
         "file_count": 31,
         "size_bytes": 155499,
         "notes": "Slidev guide docs, starter deck, and Claude plugin metadata."
+      },
+      {
+        "category": "05-ppt-generation",
+        "folder": "marp-cli",
+        "source_repo": "https://github.com/marp-team/marp-cli",
+        "branch": "main",
+        "commit_sha": "95a1c51dd69d2c2d58624204cab27e981bd013d3",
+        "extraction_mode": "paths",
+        "subpath_or_filter": [
+          "docs",
+          "package.json",
+          "src/converter.ts"
+        ],
+        "license": "MIT",
+        "commercial_flag": "SAFE_COMMERCIAL",
+        "extracted_at": "2026-12-31T11:15:51Z",
+        "file_count": 46,
+        "size_bytes": 6931773,
+        "notes": "Wave 2 (web deep-dive): Marp CLI docs & converter reference (Markdown -> PPTX / PDF / HTML slides)."
       }
     ],
     "06-payment-gateway": [
@@ -488,6 +552,21 @@
         "file_count": 123,
         "size_bytes": 1992121,
         "notes": "Core StripeClient, v1/v2 webhook verification, checkout, billing, and refund modules."
+      },
+      {
+        "category": "06-payment-gateway",
+        "folder": "stripe-ai",
+        "source_repo": "https://github.com/stripe/ai",
+        "branch": "main",
+        "commit_sha": "335fe82ee80360ef58431ed621446dcc5ecad105",
+        "extraction_mode": "full",
+        "subpath_or_filter": null,
+        "license": "MIT",
+        "commercial_flag": "SAFE_COMMERCIAL",
+        "extracted_at": "2026-12-31T11:15:51Z",
+        "file_count": 370,
+        "size_bytes": 3682684,
+        "notes": "Wave 2 (web deep-dive): official Stripe AI plugins, skills & remote MCP guidance (replaces deprecated @stripe/agent-toolkit)."
       }
     ],
     "07-subtitles-autodubbing-user-choice": [
@@ -569,13 +648,170 @@
         "file_count": 48,
         "size_bytes": 277558,
         "notes": "Verified active continuation fork (PyPI: coqui-tts). MPL-2.0 code OK commercially; XTTS weights remain CPML non-commercial."
+      },
+      {
+        "category": "07-subtitles-autodubbing-user-choice",
+        "folder": "kokoro",
+        "source_repo": "https://github.com/hexgrad/kokoro",
+        "branch": "main",
+        "commit_sha": "dfb907a02bba8152ca444717ca5d78747ccb4bec",
+        "extraction_mode": "paths",
+        "subpath_or_filter": [
+          "kokoro",
+          "examples",
+          "demo",
+          "pyproject.toml"
+        ],
+        "license": "Apache-2.0",
+        "commercial_flag": "SAFE_COMMERCIAL",
+        "extracted_at": "2026-12-31T11:15:51Z",
+        "file_count": 22,
+        "size_bytes": 309152,
+        "notes": "Wave 2 (web deep-dive): lightweight 82M open-weight Apache-2.0 TTS \u2014 COMMERCIAL-SAFE alternative to CPML XTTS!"
+      },
+      {
+        "category": "07-subtitles-autodubbing-user-choice",
+        "folder": "chatterbox",
+        "source_repo": "https://github.com/resemble-ai/chatterbox",
+        "branch": "master",
+        "commit_sha": "cc812d31d4a9b05452a1b906b086f5417a4cbd4a",
+        "extraction_mode": "full",
+        "subpath_or_filter": null,
+        "license": "MIT",
+        "commercial_flag": "SAFE_COMMERCIAL",
+        "extracted_at": "2026-12-31T11:15:51Z",
+        "file_count": 68,
+        "size_bytes": 1904224,
+        "notes": "Wave 2 (web deep-dive): MIT-licensed expressive zero-shot multilingual voice cloning (verify any bundled prompt audio separately; always require speaker consent!)."
+      }
+    ],
+    "08-agent-core-skills-mcp-and-evals": [
+      {
+        "category": "08-agent-core-skills-mcp-and-evals",
+        "folder": "agentskills-spec",
+        "source_repo": "https://github.com/agentskills/agentskills",
+        "branch": "main",
+        "commit_sha": "83021e2be457a9b6679148719c1f6074f0ad975e",
+        "extraction_mode": "full",
+        "subpath_or_filter": null,
+        "license": "Apache-2.0",
+        "commercial_flag": "SAFE_COMMERCIAL",
+        "extracted_at": "2026-12-31T11:15:51Z",
+        "file_count": 142,
+        "size_bytes": 1695643,
+        "notes": "Wave 2 (web deep-dive): official open Agent Skills (SKILL.md) specification & docs (agentskills.io)."
+      },
+      {
+        "category": "08-agent-core-skills-mcp-and-evals",
+        "folder": "vercel-skills-cli",
+        "source_repo": "https://github.com/vercel-labs/skills",
+        "branch": "main",
+        "commit_sha": "d39719a60cc463f507bec94c362b15b2bdd08a4e",
+        "extraction_mode": "full",
+        "subpath_or_filter": null,
+        "license": "MIT",
+        "commercial_flag": "SAFE_COMMERCIAL",
+        "extracted_at": "2026-12-31T11:15:51Z",
+        "file_count": 436,
+        "size_bytes": 2946074,
+        "notes": "Wave 2 (web deep-dive): official npx skills / skills.sh CLI package manager for AI agents."
+      },
+      {
+        "category": "08-agent-core-skills-mcp-and-evals",
+        "folder": "openai-skills",
+        "source_repo": "https://github.com/openai/skills",
+        "branch": "main",
+        "commit_sha": "49f948faa9258a0c61caceaf225e179651397431",
+        "extraction_mode": "full",
+        "subpath_or_filter": null,
+        "license": "Check per-skill LICENSE",
+        "commercial_flag": "CHECK_SUBFOLDER_LICENSE",
+        "extracted_at": "2026-12-31T11:15:51Z",
+        "file_count": 783,
+        "size_bytes": 4718187,
+        "notes": "Wave 2 (web deep-dive): official OpenAI Codex skills catalog & reference implementations."
+      },
+      {
+        "category": "08-agent-core-skills-mcp-and-evals",
+        "folder": "playwright-mcp",
+        "source_repo": "https://github.com/microsoft/playwright-mcp",
+        "branch": "main",
+        "commit_sha": "75f4181ec2bb2517c8483f28540f4d7805a589e8",
+        "extraction_mode": "full",
+        "subpath_or_filter": null,
+        "license": "Apache-2.0",
+        "commercial_flag": "SAFE_COMMERCIAL",
+        "extracted_at": "2026-12-31T11:15:51Z",
+        "file_count": 46,
+        "size_bytes": 252401,
+        "notes": "Wave 2 (web deep-dive): official Microsoft Playwright MCP server (accessibility-tree browser automation & QA)."
+      },
+      {
+        "category": "08-agent-core-skills-mcp-and-evals",
+        "folder": "playwright-cli",
+        "source_repo": "https://github.com/microsoft/playwright-cli",
+        "branch": "main",
+        "commit_sha": "030f1f2d2e9462631507ec8a4957d79d5f9ae5c5",
+        "extraction_mode": "full",
+        "subpath_or_filter": null,
+        "license": "Apache-2.0",
+        "commercial_flag": "SAFE_COMMERCIAL",
+        "extracted_at": "2026-12-31T11:15:51Z",
+        "file_count": 36,
+        "size_bytes": 184494,
+        "notes": "Wave 2 (web deep-dive): token-efficient Playwright CLI + Agent Skills for coding agents."
+      },
+      {
+        "category": "08-agent-core-skills-mcp-and-evals",
+        "folder": "promptfoo",
+        "source_repo": "https://github.com/promptfoo/promptfoo",
+        "branch": "main",
+        "commit_sha": "bf22ee9a08e8c25be5e89d33b63a2e9792b49918",
+        "extraction_mode": "paths",
+        "subpath_or_filter": [
+          "site/docs/red-team",
+          "site/docs/guides/evaluate-rag.md",
+          "examples/agent-evaluation",
+          "examples/simple-cli",
+          "AGENTS.md",
+          "CLAUDE.md"
+        ],
+        "license": "MIT",
+        "commercial_flag": "SAFE_COMMERCIAL",
+        "extracted_at": "2026-12-31T11:15:51Z",
+        "file_count": 160,
+        "size_bytes": 914929,
+        "notes": "Wave 2 (web deep-dive): sparse-extracted Promptfoo eval/RAG/red-teaming docs & examples (full 885 MB repo excluded)."
+      },
+      {
+        "category": "08-agent-core-skills-mcp-and-evals",
+        "folder": "inspect_ai",
+        "source_repo": "https://github.com/UKGovernmentBEIS/inspect_ai",
+        "branch": "main",
+        "commit_sha": "298bc25aa1c9d09e396fe30dbe78836542b31b8b",
+        "extraction_mode": "paths",
+        "subpath_or_filter": [
+          "docs",
+          "examples",
+          "AGENTS.md",
+          "CLAUDE.md",
+          "pyproject.toml"
+        ],
+        "license": "MIT",
+        "commercial_flag": "SAFE_COMMERCIAL",
+        "extracted_at": "2026-12-31T11:15:51Z",
+        "file_count": 321,
+        "size_bytes": 12420512,
+        "notes": "Wave 2 (web deep-dive): sparse-extracted UK AISI Inspect AI sandboxed agent evaluation docs & examples (full 525 MB repo excluded)."
       }
     ]
   },
   "summary": {
-    "total_entries": 30,
-    "total_files": 3908,
-    "total_bytes": 81467509,
+    "total_entries": 44,
+    "total_files": 7351,
+    "total_bytes": 127717334,
     "failures": []
-  }
+  },
+  "updated_at": "2026-12-31T11:15:51Z",
+  "wave2_added_at": "2026-12-31T11:15:51Z"
 }

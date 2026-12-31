@@ -1,0 +1,20 @@
+{
+  "category": "07-subtitles-autodubbing-user-choice",
+  "folder": "kokoro",
+  "source_repo": "https://github.com/hexgrad/kokoro",
+  "branch": "main",
+  "commit_sha": "dfb907a02bba8152ca444717ca5d78747ccb4bec",
+  "extraction_mode": "paths",
+  "subpath_or_filter": [
+    "kokoro",
+    "examples",
+    "demo",
+    "pyproject.toml"
+  ],
+  "license": "Apache-2.0",
+  "commercial_flag": "SAFE_COMMERCIAL",
+  "extracted_at": "2026-12-31T11:15:51Z",
+  "file_count": 22,
+  "size_bytes": 309152,
+  "notes": "Wave 2 (web deep-dive): lightweight 82M open-weight Apache-2.0 TTS \u2014 COMMERCIAL-SAFE alternative to CPML XTTS!"
+}
