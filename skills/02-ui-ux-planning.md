@@ -1,3 +1,18 @@
+<!-- anim-header:start -->
+<p align="center">
+  <img src="../assets/skill-02-uiux.svg" alt="Skill 02 Animated Header" width="100%"/>
+</p>
+
+<p align="center">
+  <a href="../README.md">🏠 Home</a> •
+  <a href="../evaluation/ui-ux-quality-checklist.md">✅ QA Checklist</a> •
+  <a href="../examples/ui-ux/">🧪 Examples</a> •
+  <a href="../RESEARCH_METHODOLOGY.md">📊 Verification Matrix</a>
+</p>
+
+<img src="../assets/section-divider.svg" alt="" width="100%"/>
+<!-- anim-header:end -->
+
 # Skill 02 — UI/UX Planning Before Implementation
 
 > **Category ID:** `02-ui-ux-planning`  
@@ -295,3 +310,14 @@ Full checklist: [evaluation/ui-ux-quality-checklist.md](../evaluation/ui-ux-qual
 **Agent workflow:**
 1. Run `interface-quality-audit` + `accessibility-audit.md` + `ai-slop-check.md`.
 2. Return prioritized **P1 (blocking usability/a11y)** and **P2 (hierarchy/spacing/microcopy)** findings with exact file paths, screenshots (if browser available), and surgical patch recommendations.
+
+<!-- anim-footer:start -->
+
+<img src="../assets/section-divider.svg" alt="" width="100%"/>
+
+<p align="center"><a href="01-image-generation.md">← Previous</a> &nbsp;•&nbsp; <a href="../README.md">Home</a> &nbsp;•&nbsp; <a href="../evaluation/ui-ux-quality-checklist.md">QA Checklist</a> &nbsp;•&nbsp; <a href="03-web-animations.md">Next →</a></p>
+
+<p align="center">
+  <img src="../assets/footer-banner.svg" alt="Ultimate-AI-Agent-Skills Footer" width="100%"/>
+</p>
+<!-- anim-footer:end -->

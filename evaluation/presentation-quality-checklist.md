@@ -1,3 +1,21 @@
+<!-- anim-header:start -->
+<p align="center">
+  <img src="../assets/eval-banner.svg" alt="Quality & Security QA Gate Animated Header" width="100%"/>
+</p>
+
+<p align="center">
+  <a href="../README.md">🏠 Home</a> •
+  <a href="image-quality-checklist.md">Image</a> •
+  <a href="ui-ux-quality-checklist.md">UI/UX</a> •
+  <a href="animation-quality-checklist.md">Animation</a> •
+  <a href="presentation-quality-checklist.md">Deck</a> •
+  <a href="payment-security-checklist.md">Payments</a> •
+  <a href="dubbing-quality-checklist.md">Dubbing</a>
+</p>
+
+<img src="../assets/section-divider.svg" alt="" width="100%"/>
+<!-- anim-header:end -->
+
 # Presentation Quality Evaluation Checklist
 
 Use this checklist for both Python (`python-pptx`, `nbconvert`) and advanced (`PptxGenJS`, `Slidev`) decks.  
@@ -32,3 +50,14 @@ Use this checklist for both Python (`python-pptx`, `nbconvert`) and advanced (`P
 - [ ] Deck converted to PDF/images (`soffice.py` or Playwright for Slidev) and **every single slide visually inspected**
 - [ ] Zero clipped text, shape overlaps, out-of-bounds elements, missing images, or orphaned template visuals
 - [ ] Opens cleanly with zero PowerPoint repair dialogs
+
+<!-- anim-footer:start -->
+
+<img src="../assets/section-divider.svg" alt="" width="100%"/>
+
+<p align="center"><a href="../README.md">← Back to Ultimate-AI-Agent-Skills</a></p>
+
+<p align="center">
+  <img src="../assets/footer-banner.svg" alt="Ultimate-AI-Agent-Skills Footer" width="100%"/>
+</p>
+<!-- anim-footer:end -->

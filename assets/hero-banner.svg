@@ -1,0 +1,179 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="100%" role="img" aria-label="Ultimate-AI-Agent-Skills — Animated Hero Banner">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070D19"/>
+      <stop offset="55%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#0C1B2A"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="18%" cy="30%" r="48%">
+      <stop offset="0%" stop-color="#0D9488" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#0D9488" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="84%" cy="55%" r="42%">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#0284C7" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accentText" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="48%" stop-color="#5EEAD4"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <linearGradient id="topSheen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#14B8A6" stop-opacity="0"/>
+      <stop offset="45%" stop-color="#5EEAD4" stop-opacity="0.95"/>
+      <stop offset="55%" stop-color="#38BDF8" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+      <animateTransform attributeName="gradientTransform" type="translate" from="-1 0" to="1 0" dur="4.2s" repeatCount="indefinite"/>
+    </linearGradient>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="0.9" fill="#334155" opacity="0.42"/>
+    </pattern>
+    <clipPath id="clip"><rect width="1200" height="320" rx="16"/></clipPath>
+    <style>
+      
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; transition: none !important; }
+}
+
+      .fadeUp { animation: fadeUp 0.9s cubic-bezier(0.22, 1, 0.36, 1) both; }
+      .d1 { animation-delay: 0.08s; }
+      .d2 { animation-delay: 0.22s; }
+      .d3 { animation-delay: 0.36s; }
+      @keyframes fadeUp {
+        from { opacity: 0; transform: translateY(10px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+      .breathe { animation: breathe 7s ease-in-out infinite; }
+      @keyframes breathe {
+        0%, 100% { opacity: 0.85; }
+        50% { opacity: 1; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="320" fill="url(#bg)"/>
+    <rect width="1200" height="320" fill="url(#dots)"/>
+    <rect class="breathe" width="1200" height="320" fill="url(#glow1)"/>
+    <rect class="breathe" width="1200" height="320" fill="url(#glow2)"/>
+
+    <!-- Animated top hairline sheen -->
+    <rect x="0" y="0" width="1200" height="3" fill="#1E293B"/>
+    <rect x="0" y="0" width="1200" height="3" fill="url(#topSheen)"/>
+
+    <!-- Right-side animated 7-domain skill graph -->
+    <g opacity="0.92">
+      <path id="ep0" d="M850,88 L985,62" stroke="#334155" stroke-width="1.2" opacity="0.75" fill="none"/><path id="ep1" d="M985,62 L1110,108" stroke="#334155" stroke-width="1.2" opacity="0.75" fill="none"/><path id="ep2" d="M850,88 L915,165" stroke="#334155" stroke-width="1.2" opacity="0.75" fill="none"/><path id="ep3" d="M985,62 L915,165" stroke="#334155" stroke-width="1.2" opacity="0.75" fill="none"/><path id="ep4" d="M985,62 L1045,178" stroke="#334155" stroke-width="1.2" opacity="0.75" fill="none"/><path id="ep5" d="M1110,108 L1045,178" stroke="#334155" stroke-width="1.2" opacity="0.75" fill="none"/><path id="ep6" d="M915,165 L1045,178" stroke="#334155" stroke-width="1.2" opacity="0.75" fill="none"/><path id="ep7" d="M915,165 L865,244" stroke="#334155" stroke-width="1.2" opacity="0.75" fill="none"/><path id="ep8" d="M1045,178 L1035,252" stroke="#334155" stroke-width="1.2" opacity="0.75" fill="none"/><path id="ep9" d="M865,244 L1035,252" stroke="#334155" stroke-width="1.2" opacity="0.75" fill="none"/>
+      <circle r="2.4" fill="#2DD4BF" opacity="0.9"><animateMotion dur="2.6s" begin="0.00s" repeatCount="indefinite"><mpath href="#ep0"/></animateMotion></circle><circle r="2.4" fill="#38BDF8" opacity="0.9"><animateMotion dur="3.3s" begin="0.45s" repeatCount="indefinite"><mpath href="#ep1"/></animateMotion></circle><circle r="2.4" fill="#2DD4BF" opacity="0.9"><animateMotion dur="4.0s" begin="0.90s" repeatCount="indefinite"><mpath href="#ep2"/></animateMotion></circle><circle r="2.4" fill="#38BDF8" opacity="0.9"><animateMotion dur="4.7s" begin="1.35s" repeatCount="indefinite"><mpath href="#ep3"/></animateMotion></circle><circle r="2.4" fill="#2DD4BF" opacity="0.9"><animateMotion dur="2.6s" begin="1.80s" repeatCount="indefinite"><mpath href="#ep4"/></animateMotion></circle><circle r="2.4" fill="#38BDF8" opacity="0.9"><animateMotion dur="3.3s" begin="2.25s" repeatCount="indefinite"><mpath href="#ep5"/></animateMotion></circle><circle r="2.4" fill="#2DD4BF" opacity="0.9"><animateMotion dur="4.0s" begin="0.20s" repeatCount="indefinite"><mpath href="#ep6"/></animateMotion></circle><circle r="2.4" fill="#38BDF8" opacity="0.9"><animateMotion dur="4.7s" begin="0.65s" repeatCount="indefinite"><mpath href="#ep7"/></animateMotion></circle><circle r="2.4" fill="#2DD4BF" opacity="0.9"><animateMotion dur="2.6s" begin="1.10s" repeatCount="indefinite"><mpath href="#ep8"/></animateMotion></circle><circle r="2.4" fill="#38BDF8" opacity="0.9"><animateMotion dur="3.3s" begin="1.55s" repeatCount="indefinite"><mpath href="#ep9"/></animateMotion></circle>
+      
+        <g transform="translate(850,88)">
+          <circle r="15" fill="#2DD4BF" opacity="0.10">
+            <animate attributeName="r" values="13;21;13" dur="3.6s" begin="0.0s" repeatCount="indefinite"/>
+            <animate attributeName="opacity" values="0.18;0.02;0.18" dur="3.6s" begin="0.0s" repeatCount="indefinite"/>
+          </circle>
+          <circle r="7.5" fill="#0F172A" stroke="#2DD4BF" stroke-width="1.8"/>
+          <circle r="2.8" fill="#2DD4BF"/>
+          <text x="0" y="23" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" font-weight="600" fill="#94A3B8" letter-spacing="0.8">01 IMG</text>
+        </g>
+        <g transform="translate(985,62)">
+          <circle r="15" fill="#38BDF8" opacity="0.10">
+            <animate attributeName="r" values="13;21;13" dur="3.6s" begin="0.3s" repeatCount="indefinite"/>
+            <animate attributeName="opacity" values="0.18;0.02;0.18" dur="3.6s" begin="0.3s" repeatCount="indefinite"/>
+          </circle>
+          <circle r="7.5" fill="#0F172A" stroke="#38BDF8" stroke-width="1.8"/>
+          <circle r="2.8" fill="#38BDF8"/>
+          <text x="0" y="23" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" font-weight="600" fill="#94A3B8" letter-spacing="0.8">02 UX</text>
+        </g>
+        <g transform="translate(1110,108)">
+          <circle r="15" fill="#5EEAD4" opacity="0.10">
+            <animate attributeName="r" values="13;21;13" dur="3.6s" begin="0.6s" repeatCount="indefinite"/>
+            <animate attributeName="opacity" values="0.18;0.02;0.18" dur="3.6s" begin="0.6s" repeatCount="indefinite"/>
+          </circle>
+          <circle r="7.5" fill="#0F172A" stroke="#5EEAD4" stroke-width="1.8"/>
+          <circle r="2.8" fill="#5EEAD4"/>
+          <text x="0" y="23" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" font-weight="600" fill="#94A3B8" letter-spacing="0.8">03 FX</text>
+        </g>
+        <g transform="translate(915,165)">
+          <circle r="15" fill="#38BDF8" opacity="0.10">
+            <animate attributeName="r" values="13;21;13" dur="3.6s" begin="0.9s" repeatCount="indefinite"/>
+            <animate attributeName="opacity" values="0.18;0.02;0.18" dur="3.6s" begin="0.9s" repeatCount="indefinite"/>
+          </circle>
+          <circle r="7.5" fill="#0F172A" stroke="#38BDF8" stroke-width="1.8"/>
+          <circle r="2.8" fill="#38BDF8"/>
+          <text x="0" y="23" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" font-weight="600" fill="#94A3B8" letter-spacing="0.8">04 PY</text>
+        </g>
+        <g transform="translate(1045,178)">
+          <circle r="15" fill="#2DD4BF" opacity="0.10">
+            <animate attributeName="r" values="13;21;13" dur="3.6s" begin="1.2s" repeatCount="indefinite"/>
+            <animate attributeName="opacity" values="0.18;0.02;0.18" dur="3.6s" begin="1.2s" repeatCount="indefinite"/>
+          </circle>
+          <circle r="7.5" fill="#0F172A" stroke="#2DD4BF" stroke-width="1.8"/>
+          <circle r="2.8" fill="#2DD4BF"/>
+          <text x="0" y="23" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" font-weight="600" fill="#94A3B8" letter-spacing="0.8">05 PPT</text>
+        </g>
+        <g transform="translate(865,244)">
+          <circle r="15" fill="#FBBF24" opacity="0.10">
+            <animate attributeName="r" values="13;21;13" dur="3.6s" begin="1.5s" repeatCount="indefinite"/>
+            <animate attributeName="opacity" values="0.18;0.02;0.18" dur="3.6s" begin="1.5s" repeatCount="indefinite"/>
+          </circle>
+          <circle r="7.5" fill="#0F172A" stroke="#FBBF24" stroke-width="1.8"/>
+          <circle r="2.8" fill="#FBBF24"/>
+          <text x="0" y="23" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" font-weight="600" fill="#94A3B8" letter-spacing="0.8">06 PAY</text>
+        </g>
+        <g transform="translate(1035,252)">
+          <circle r="15" fill="#60A5FA" opacity="0.10">
+            <animate attributeName="r" values="13;21;13" dur="3.6s" begin="1.8s" repeatCount="indefinite"/>
+            <animate attributeName="opacity" values="0.18;0.02;0.18" dur="3.6s" begin="1.8s" repeatCount="indefinite"/>
+          </circle>
+          <circle r="7.5" fill="#0F172A" stroke="#60A5FA" stroke-width="1.8"/>
+          <circle r="2.8" fill="#60A5FA"/>
+          <text x="0" y="23" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" font-weight="600" fill="#94A3B8" letter-spacing="0.8">07 DUB</text>
+        </g>
+    </g>
+
+    <!-- Left-side crisp typography -->
+    <g transform="translate(64, 62)">
+      <!-- Live pill -->
+      <g class="fadeUp d1">
+        <rect x="0" y="0" width="338" height="28" rx="14" fill="#0F172A" stroke="#1E293B" stroke-width="1.2"/>
+        <circle cx="16" cy="14" r="4" fill="#2DD4BF">
+          <animate attributeName="opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite"/>
+        </circle>
+        <text x="29" y="18" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" fill="#CBD5E1" letter-spacing="1.0">7 DOMAINS · 21 VERIFIED REPOS · LIVE 2026</text>
+      </g>
+
+      <!-- Title -->
+      <g class="fadeUp d2">
+        <text x="0" y="92" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="50" font-weight="800" fill="url(#accentText)" letter-spacing="-1.2">Ultimate-AI-Agent-Skills</text>
+      </g>
+
+      <!-- Subtitle -->
+      <g class="fadeUp d3">
+        <text x="0" y="130" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="400" fill="#CBD5E1">
+          A verified, progressive-disclosure skill library equipping AI agents across
+        </text>
+        <text x="0" y="155" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="400" fill="#94A3B8">
+          image generation · UI/UX planning · web motion · decks · payments · auto-dubbing
+        </text>
+      </g>
+
+      <!-- Bottom crisp stat row -->
+      <g transform="translate(0, 192)" class="fadeUp d3">
+        <rect x="0" y="0" width="128" height="34" rx="8" fill="#132238" stroke="#1E3A5F" stroke-width="1"/>
+        <text x="14" y="21" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" fill="#5EEAD4">01–07</text>
+        <text x="58" y="21" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#CBD5E1">Playbooks</text>
+
+        <rect x="140" y="0" width="122" height="34" rx="8" fill="#132238" stroke="#1E3A5F" stroke-width="1"/>
+        <text x="154" y="21" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" fill="#38BDF8">6</text>
+        <text x="171" y="21" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#CBD5E1">QA Gates</text>
+
+        <rect x="274" y="0" width="154" height="34" rx="8" fill="#132238" stroke="#1E3A5F" stroke-width="1"/>
+        <text x="288" y="21" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" fill="#FBBF24">MIT</text>
+        <text x="320" y="21" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#CBD5E1">Verified Docs</text>
+      </g>
+    </g>
+
+    <!-- Subtle outer border -->
+    <rect x="0.75" y="0.75" width="1198.5" height="318.5" rx="15.5" fill="none" stroke="#1E293B" stroke-width="1.5"/>
+  </g>
+</svg>

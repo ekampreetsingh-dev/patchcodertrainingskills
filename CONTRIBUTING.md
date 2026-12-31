@@ -1,3 +1,18 @@
+<!-- anim-header:start -->
+<p align="center">
+  <img src="assets/docs-banner.svg" alt="CONTRIBUTING.md Animated Header" width="100%"/>
+</p>
+
+<p align="center">
+  <a href="README.md">🏠 Home</a> •
+  <a href="RESEARCH_METHODOLOGY.md">Verification Matrix</a> •
+  <a href="docs/security-and-licensing.md">Security &amp; Licensing</a> •
+  <a href="CONTRIBUTING.md">Contributing</a>
+</p>
+
+<img src="assets/section-divider.svg" alt="" width="100%"/>
+<!-- anim-header:end -->
+
 # Contributing to Ultimate-AI-Agent-Skills
 
 Thank you for helping keep this AI agent skill library accurate, practical, and safe!
@@ -29,3 +44,14 @@ When an upstream repository becomes archived, deleted, or critically unmaintaine
 - Document the maintenance status transparently in the category guide and `RESEARCH_METHODOLOGY.md`.
 - Verify a suitable active replacement (ideally permissive license, strong docs, recent commits, clean API).
 - Update installation instructions, license warnings, checklists, and examples to match.
+
+<!-- anim-footer:start -->
+
+<img src="assets/section-divider.svg" alt="" width="100%"/>
+
+<p align="center"><a href="README.md">← Back to Ultimate-AI-Agent-Skills</a></p>
+
+<p align="center">
+  <img src="assets/footer-banner.svg" alt="Ultimate-AI-Agent-Skills Footer" width="100%"/>
+</p>
+<!-- anim-footer:end -->

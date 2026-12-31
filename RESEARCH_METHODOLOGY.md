@@ -1,3 +1,18 @@
+<!-- anim-header:start -->
+<p align="center">
+  <img src="assets/docs-banner.svg" alt="RESEARCH_METHODOLOGY.md Animated Header" width="100%"/>
+</p>
+
+<p align="center">
+  <a href="README.md">🏠 Home</a> •
+  <a href="RESEARCH_METHODOLOGY.md">Verification Matrix</a> •
+  <a href="docs/security-and-licensing.md">Security &amp; Licensing</a> •
+  <a href="CONTRIBUTING.md">Contributing</a>
+</p>
+
+<img src="assets/section-divider.svg" alt="" width="100%"/>
+<!-- anim-header:end -->
+
 # Research Methodology & Live Verification Snapshot
 
 ## Purpose
@@ -61,3 +76,14 @@ Each of the 21 category entries was evaluated against:
    - While preserving the exact 3 requested repos in Category 02, two widely adopted alternatives were verified live for readers seeking larger community-maintained packs: `nextlevelbuilder/ui-ux-pro-max-skill` (`176,532★`, `MIT`, pushed `2026-12-29`) and `pbakaus/impeccable` (`133,855★`, `Apache-2.0`, pushed `2026-12-29`).
 4. **Early-Stage Community Repos Flagged Transparently:**
    - `quinteroac/comfy-agent-tools` (`4★`), `thanhaq/interface-compass-skills` (`0★`), and `scanadi/design-skill` (`0★`) were all confirmed live, MIT-licensed, and genuinely well-structured; teams adopting them in production should pin commits/versions and review scripts prior to execution.
+
+<!-- anim-footer:start -->
+
+<img src="assets/section-divider.svg" alt="" width="100%"/>
+
+<p align="center"><a href="README.md">← Back to Ultimate-AI-Agent-Skills</a></p>
+
+<p align="center">
+  <img src="assets/footer-banner.svg" alt="Ultimate-AI-Agent-Skills Footer" width="100%"/>
+</p>
+<!-- anim-footer:end -->

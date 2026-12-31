@@ -1,3 +1,21 @@
+<!-- anim-header:start -->
+<p align="center">
+  <img src="../assets/eval-banner.svg" alt="Quality & Security QA Gate Animated Header" width="100%"/>
+</p>
+
+<p align="center">
+  <a href="../README.md">🏠 Home</a> •
+  <a href="image-quality-checklist.md">Image</a> •
+  <a href="ui-ux-quality-checklist.md">UI/UX</a> •
+  <a href="animation-quality-checklist.md">Animation</a> •
+  <a href="presentation-quality-checklist.md">Deck</a> •
+  <a href="payment-security-checklist.md">Payments</a> •
+  <a href="dubbing-quality-checklist.md">Dubbing</a>
+</p>
+
+<img src="../assets/section-divider.svg" alt="" width="100%"/>
+<!-- anim-header:end -->
+
 # Subtitles & Automatic Dubbing Quality Checklist
 
 Use this checklist across all **12 stages** of the user-controlled dubbing workflow.  
@@ -36,3 +54,14 @@ Use this checklist across all **12 stages** of the user-controlled dubbing workf
 - [ ] Representative preview clip generated (covering speaker transitions) and **approved by user** in Step 11
 - [ ] Final muxed video (`MP4`) verified for A/V sync across start, middle, and end
 - [ ] Clean `.SRT`/`.VTT` subtitle files verified UTF-8 encoded (preserving diacritics/non-Latin scripts!) and delivered alongside video
+
+<!-- anim-footer:start -->
+
+<img src="../assets/section-divider.svg" alt="" width="100%"/>
+
+<p align="center"><a href="../README.md">← Back to Ultimate-AI-Agent-Skills</a></p>
+
+<p align="center">
+  <img src="../assets/footer-banner.svg" alt="Ultimate-AI-Agent-Skills Footer" width="100%"/>
+</p>
+<!-- anim-footer:end -->

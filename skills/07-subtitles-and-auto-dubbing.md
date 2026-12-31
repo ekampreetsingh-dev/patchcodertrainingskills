@@ -1,3 +1,18 @@
+<!-- anim-header:start -->
+<p align="center">
+  <img src="../assets/skill-07-dubbing.svg" alt="Skill 07 Animated Header" width="100%"/>
+</p>
+
+<p align="center">
+  <a href="../README.md">🏠 Home</a> •
+  <a href="../evaluation/dubbing-quality-checklist.md">✅ QA Checklist</a> •
+  <a href="../examples/dubbing/">🧪 Examples</a> •
+  <a href="../RESEARCH_METHODOLOGY.md">📊 Verification Matrix</a>
+</p>
+
+<img src="../assets/section-divider.svg" alt="" width="100%"/>
+<!-- anim-header:end -->
+
 # Skill 07 — Subtitles and Automatic Dubbing
 
 > **Category ID:** `07-subtitles-and-auto-dubbing`  
@@ -262,3 +277,14 @@ Full checklist: [evaluation/dubbing-quality-checklist.md](../evaluation/dubbing-
 **Agent workflow:**
 1. **Flag license gate immediately:** `whisperX` (`BSD-2-Clause`) is suitable for transcription/alignment (after checking sub-model cards), but **do NOT use `seamless_communication` (`CC-BY-NC-4.0`) or `XTTS-v2` (`CPML`) weights** for commercial SaaS!
 2. Execute Steps 1–5 with `whisperX` + user subtitle review, and recommend commercially licensed translation + commercial TTS voice providers (with voice consent) for Steps 7–9.
+
+<!-- anim-footer:start -->
+
+<img src="../assets/section-divider.svg" alt="" width="100%"/>
+
+<p align="center"><a href="06-payment-gateway-integration.md">← Previous</a> &nbsp;•&nbsp; <a href="../README.md">Home</a> &nbsp;•&nbsp; <a href="../evaluation/dubbing-quality-checklist.md">QA Checklist</a> &nbsp;•&nbsp; End →</p>
+
+<p align="center">
+  <img src="../assets/footer-banner.svg" alt="Ultimate-AI-Agent-Skills Footer" width="100%"/>
+</p>
+<!-- anim-footer:end -->

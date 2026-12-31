@@ -1,3 +1,19 @@
+<!-- anim-header:start -->
+<p align="center">
+  <img src="../assets/docs-banner.svg" alt="Documentation Animated Header" width="100%"/>
+</p>
+
+<p align="center">
+  <a href="../README.md">🏠 Home</a> •
+  <a href="architecture.md">Architecture</a> •
+  <a href="agent-integration-guide.md">Integration</a> •
+  <a href="learning-roadmap.md">Roadmap</a> •
+  <a href="security-and-licensing.md">Security &amp; Licensing</a>
+</p>
+
+<img src="../assets/section-divider.svg" alt="" width="100%"/>
+<!-- anim-header:end -->
+
 # Security & Licensing Guide
 
 ## 1. Software Code vs. AI Model Weight Licenses
@@ -56,3 +72,14 @@ One of the most costly mistakes teams make is assuming a permissive **code** lic
 - **Explicit Consent Mandatory:** Never clone, mimic, or synthesize an identifiable person's voice without verifiable, documented consent from the speaker.
 - **Synthetic Media Disclosure:** Recommend clear labeling/metadata when delivering AI-generated imagery, audio, or dubbed video.
 - **Respect Brand & Visual IP:** In UI/UX reference-to-implementation workflows, extract structural layout grammar and design principles—never copy proprietary logos, copyrighted photography, or protected brand assets.
+
+<!-- anim-footer:start -->
+
+<img src="../assets/section-divider.svg" alt="" width="100%"/>
+
+<p align="center"><a href="../README.md">← Back to Ultimate-AI-Agent-Skills</a></p>
+
+<p align="center">
+  <img src="../assets/footer-banner.svg" alt="Ultimate-AI-Agent-Skills Footer" width="100%"/>
+</p>
+<!-- anim-footer:end -->

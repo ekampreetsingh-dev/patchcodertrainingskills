@@ -1,3 +1,19 @@
+<!-- anim-header:start -->
+<p align="center">
+  <img src="../assets/docs-banner.svg" alt="Documentation Animated Header" width="100%"/>
+</p>
+
+<p align="center">
+  <a href="../README.md">🏠 Home</a> •
+  <a href="architecture.md">Architecture</a> •
+  <a href="agent-integration-guide.md">Integration</a> •
+  <a href="learning-roadmap.md">Roadmap</a> •
+  <a href="security-and-licensing.md">Security &amp; Licensing</a>
+</p>
+
+<img src="../assets/section-divider.svg" alt="" width="100%"/>
+<!-- anim-header:end -->
+
 # Agent Integration Guide
 
 This guide explains how to connect **Ultimate-AI-Agent-Skills** to any modern AI agent harness (Claude Code, Cursor, Codex, Antigravity, LangGraph, CrewAI, OpenAI Agents SDK, or custom orchestration).
@@ -111,3 +127,14 @@ Design tool wrappers around deterministic verification steps:
 Add this concise directive to your agent's base instructions instead of pasting full guides:
 
 > *"You have access to the `Ultimate-AI-Agent-Skills` library under `skills/`. Before executing tasks in image generation, UI/UX design, web animations, PowerPoint/Slidev generation, payments, or subtitles/dubbing: (1) load only the matching `skills/0X-*.md` guide, (2) strictly follow its mandatory workflow and human-approval gates (never skip UI/UX planning before coding, never execute live payment mutations without confirmation, never clone voices without consent), and (3) verify your output against the matching `evaluation/*.md` checklist before completing."*
+
+<!-- anim-footer:start -->
+
+<img src="../assets/section-divider.svg" alt="" width="100%"/>
+
+<p align="center"><a href="../README.md">← Back to Ultimate-AI-Agent-Skills</a></p>
+
+<p align="center">
+  <img src="../assets/footer-banner.svg" alt="Ultimate-AI-Agent-Skills Footer" width="100%"/>
+</p>
+<!-- anim-footer:end -->

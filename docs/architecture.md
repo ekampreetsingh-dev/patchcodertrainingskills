@@ -1,3 +1,23 @@
+<!-- anim-header:start -->
+<p align="center">
+  <img src="../assets/docs-banner.svg" alt="Documentation Animated Header" width="100%"/>
+</p>
+
+<p align="center">
+  <a href="../README.md">🏠 Home</a> •
+  <a href="architecture.md">Architecture</a> •
+  <a href="agent-integration-guide.md">Integration</a> •
+  <a href="learning-roadmap.md">Roadmap</a> •
+  <a href="security-and-licensing.md">Security &amp; Licensing</a>
+</p>
+
+<img src="../assets/section-divider.svg" alt="" width="100%"/>
+
+<p align="center">
+  <img src="../assets/architecture-flow.svg" alt="Animated Progressive Disclosure Pipeline" width="100%"/>
+</p>
+<!-- anim-header:end -->
+
 # System Architecture — Ultimate-AI-Agent-Skills
 
 ## Design Philosophy
@@ -57,3 +77,14 @@ Real-world projects routinely chain two or more skills sequentially:
 | Full Evaluation Checklist (`evaluation/*.md`) | Right before finalizing output | Small (~500–1,000 tokens) |
 
 Never concatenate all 7 category files or vendor entire third-party repositories into every prompt.
+
+<!-- anim-footer:start -->
+
+<img src="../assets/section-divider.svg" alt="" width="100%"/>
+
+<p align="center"><a href="../README.md">← Back to Ultimate-AI-Agent-Skills</a></p>
+
+<p align="center">
+  <img src="../assets/footer-banner.svg" alt="Ultimate-AI-Agent-Skills Footer" width="100%"/>
+</p>
+<!-- anim-footer:end -->

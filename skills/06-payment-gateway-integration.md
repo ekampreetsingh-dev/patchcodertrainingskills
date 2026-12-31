@@ -1,3 +1,18 @@
+<!-- anim-header:start -->
+<p align="center">
+  <img src="../assets/skill-06-payments.svg" alt="Skill 06 Animated Header" width="100%"/>
+</p>
+
+<p align="center">
+  <a href="../README.md">🏠 Home</a> •
+  <a href="../evaluation/payment-security-checklist.md">✅ QA Checklist</a> •
+  <a href="../examples/payments/">🧪 Examples</a> •
+  <a href="../RESEARCH_METHODOLOGY.md">📊 Verification Matrix</a>
+</p>
+
+<img src="../assets/section-divider.svg" alt="" width="100%"/>
+<!-- anim-header:end -->
+
 # Skill 06 — Payment Gateway Integration
 
 > **Category ID:** `06-payment-gateway-integration`  
@@ -315,3 +330,14 @@ Complete every item in [evaluation/payment-security-checklist.md](../evaluation/
 2. Create Checkout Session referencing server-side Price ID (`mode="subscription"` or `"payment"`).
 3. Verify `checkout.session.completed` with `stripe.Webhook.construct_event(raw_body, sig, whsec)` and deduplicate `event.id`.
 4. Implement admin-only refund helper requiring explicit confirmation flag and passing `options={"idempotency_key": f"refund-{request_id}"}`.
+
+<!-- anim-footer:start -->
+
+<img src="../assets/section-divider.svg" alt="" width="100%"/>
+
+<p align="center"><a href="05-advanced-presentation-generation.md">← Previous</a> &nbsp;•&nbsp; <a href="../README.md">Home</a> &nbsp;•&nbsp; <a href="../evaluation/payment-security-checklist.md">QA Checklist</a> &nbsp;•&nbsp; <a href="07-subtitles-and-auto-dubbing.md">Next →</a></p>
+
+<p align="center">
+  <img src="../assets/footer-banner.svg" alt="Ultimate-AI-Agent-Skills Footer" width="100%"/>
+</p>
+<!-- anim-footer:end -->

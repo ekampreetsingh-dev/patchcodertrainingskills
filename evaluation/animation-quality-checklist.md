@@ -1,3 +1,21 @@
+<!-- anim-header:start -->
+<p align="center">
+  <img src="../assets/eval-banner.svg" alt="Quality & Security QA Gate Animated Header" width="100%"/>
+</p>
+
+<p align="center">
+  <a href="../README.md">🏠 Home</a> •
+  <a href="image-quality-checklist.md">Image</a> •
+  <a href="ui-ux-quality-checklist.md">UI/UX</a> •
+  <a href="animation-quality-checklist.md">Animation</a> •
+  <a href="presentation-quality-checklist.md">Deck</a> •
+  <a href="payment-security-checklist.md">Payments</a> •
+  <a href="dubbing-quality-checklist.md">Dubbing</a>
+</p>
+
+<img src="../assets/section-divider.svg" alt="" width="100%"/>
+<!-- anim-header:end -->
+
 # Web Animation Quality Evaluation Checklist
 
 Use this checklist to verify motion craft, 60–120fps runtime smoothness, and accessibility.  
@@ -31,3 +49,14 @@ Use this checklist to verify motion craft, 60–120fps runtime smoothness, and a
 
 ## Verification Note
 Test both **normal motion** and **reduced motion** in a real browser (and throttled CPU/mobile viewport when possible) before marking complete.
+
+<!-- anim-footer:start -->
+
+<img src="../assets/section-divider.svg" alt="" width="100%"/>
+
+<p align="center"><a href="../README.md">← Back to Ultimate-AI-Agent-Skills</a></p>
+
+<p align="center">
+  <img src="../assets/footer-banner.svg" alt="Ultimate-AI-Agent-Skills Footer" width="100%"/>
+</p>
+<!-- anim-footer:end -->

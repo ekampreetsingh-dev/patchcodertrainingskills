@@ -1,3 +1,21 @@
+<!-- anim-header:start -->
+<p align="center">
+  <img src="../assets/eval-banner.svg" alt="Quality & Security QA Gate Animated Header" width="100%"/>
+</p>
+
+<p align="center">
+  <a href="../README.md">🏠 Home</a> •
+  <a href="image-quality-checklist.md">Image</a> •
+  <a href="ui-ux-quality-checklist.md">UI/UX</a> •
+  <a href="animation-quality-checklist.md">Animation</a> •
+  <a href="presentation-quality-checklist.md">Deck</a> •
+  <a href="payment-security-checklist.md">Payments</a> •
+  <a href="dubbing-quality-checklist.md">Dubbing</a>
+</p>
+
+<img src="../assets/section-divider.svg" alt="" width="100%"/>
+<!-- anim-header:end -->
+
 # UI/UX Quality Evaluation Checklist
 
 Use this checklist across **pre-implementation approval** and **final ship-readiness review**.  
@@ -34,3 +52,14 @@ Use this checklist across **pre-implementation approval** and **final ship-readi
 ## 5. Priority Triage
 - **P1 (Blocker — must fix before ship):** Broken flow, missing approval gate, severe contrast/a11y failure, keyboard trap, mobile overflow/clipping.
 - **P2 (Polish — fix in same pass if scoped):** Spacing drift, weak empty-state copy, inconsistent radii, minor hierarchy tweaks.
+
+<!-- anim-footer:start -->
+
+<img src="../assets/section-divider.svg" alt="" width="100%"/>
+
+<p align="center"><a href="../README.md">← Back to Ultimate-AI-Agent-Skills</a></p>
+
+<p align="center">
+  <img src="../assets/footer-banner.svg" alt="Ultimate-AI-Agent-Skills Footer" width="100%"/>
+</p>
+<!-- anim-footer:end -->

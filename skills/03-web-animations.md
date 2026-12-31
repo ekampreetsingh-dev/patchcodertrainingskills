@@ -1,3 +1,18 @@
+<!-- anim-header:start -->
+<p align="center">
+  <img src="../assets/skill-03-animations.svg" alt="Skill 03 Animated Header" width="100%"/>
+</p>
+
+<p align="center">
+  <a href="../README.md">🏠 Home</a> •
+  <a href="../evaluation/animation-quality-checklist.md">✅ QA Checklist</a> •
+  <a href="../examples/animations/">🧪 Examples</a> •
+  <a href="../RESEARCH_METHODOLOGY.md">📊 Verification Matrix</a>
+</p>
+
+<img src="../assets/section-divider.svg" alt="" width="100%"/>
+<!-- anim-header:end -->
+
 # Skill 03 — Professional Web Animations
 
 > **Category ID:** `03-web-animations`  
@@ -336,3 +351,14 @@ Run the full rubric in [animation-quality-checklist.md](../evaluation/animation-
 - Wrap app in `<MotionConfig reducedMotion="user">`.
 - Use `layout` on task cards for smooth reflow on filter/sort changes and `AnimatePresence` for the slide-over detail drawer.
 - Spring tuned crisp (`stiffness: 420, damping: 34`) so dragging and dismissing feel instant and grounded.
+
+<!-- anim-footer:start -->
+
+<img src="../assets/section-divider.svg" alt="" width="100%"/>
+
+<p align="center"><a href="02-ui-ux-planning.md">← Previous</a> &nbsp;•&nbsp; <a href="../README.md">Home</a> &nbsp;•&nbsp; <a href="../evaluation/animation-quality-checklist.md">QA Checklist</a> &nbsp;•&nbsp; <a href="04-python-ppt-generation.md">Next →</a></p>
+
+<p align="center">
+  <img src="../assets/footer-banner.svg" alt="Ultimate-AI-Agent-Skills Footer" width="100%"/>
+</p>
+<!-- anim-footer:end -->

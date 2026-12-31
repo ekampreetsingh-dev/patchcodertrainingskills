@@ -1,3 +1,18 @@
+<!-- anim-header:start -->
+<p align="center">
+  <img src="../assets/skill-04-python-ppt.svg" alt="Skill 04 Animated Header" width="100%"/>
+</p>
+
+<p align="center">
+  <a href="../README.md">🏠 Home</a> •
+  <a href="../evaluation/presentation-quality-checklist.md">✅ QA Checklist</a> •
+  <a href="../examples/presentations/">🧪 Examples</a> •
+  <a href="../RESEARCH_METHODOLOGY.md">📊 Verification Matrix</a>
+</p>
+
+<img src="../assets/section-divider.svg" alt="" width="100%"/>
+<!-- anim-header:end -->
+
 # Skill 04 — Python PowerPoint Generation
 
 > **Category ID:** `04-python-ppt-generation`  
@@ -284,3 +299,14 @@ Activate when a user asks to automate `.pptx` generation, fill a PowerPoint temp
 1. Inspect cell metadata (`slide_type`) and tag sections (`slide`, `subslide`, `notes`, `skip`).
 2. Run `jupyter nbconvert eval.ipynb --to slides --no-input --reveal-prefix reveal.js` (ask approval first if `--execute` is requested).
 3. Verify rendered HTML slides open cleanly offline with readable plots and presenter notes.
+
+<!-- anim-footer:start -->
+
+<img src="../assets/section-divider.svg" alt="" width="100%"/>
+
+<p align="center"><a href="03-web-animations.md">← Previous</a> &nbsp;•&nbsp; <a href="../README.md">Home</a> &nbsp;•&nbsp; <a href="../evaluation/presentation-quality-checklist.md">QA Checklist</a> &nbsp;•&nbsp; <a href="05-advanced-presentation-generation.md">Next →</a></p>
+
+<p align="center">
+  <img src="../assets/footer-banner.svg" alt="Ultimate-AI-Agent-Skills Footer" width="100%"/>
+</p>
+<!-- anim-footer:end -->

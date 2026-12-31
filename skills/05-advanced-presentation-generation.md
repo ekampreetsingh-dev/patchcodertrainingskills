@@ -1,3 +1,18 @@
+<!-- anim-header:start -->
+<p align="center">
+  <img src="../assets/skill-05-advanced-ppt.svg" alt="Skill 05 Animated Header" width="100%"/>
+</p>
+
+<p align="center">
+  <a href="../README.md">🏠 Home</a> •
+  <a href="../evaluation/presentation-quality-checklist.md">✅ QA Checklist</a> •
+  <a href="../examples/presentations/">🧪 Examples</a> •
+  <a href="../RESEARCH_METHODOLOGY.md">📊 Verification Matrix</a>
+</p>
+
+<img src="../assets/section-divider.svg" alt="" width="100%"/>
+<!-- anim-header:end -->
+
 # Skill 05 — Advanced Presentation Generation
 
 > **Category ID:** `05-advanced-presentation-generation`  
@@ -295,3 +310,14 @@ Apply [evaluation/presentation-quality-checklist.md](../evaluation/presentation-
 **Agent workflow:**
 1. Author `slides.md` with Shiki magic-move code blocks, Mermaid migration diagram, `v-click` pacing, and presenter notes in HTML comments (`<!-- ... -->`).
 2. Preview locally with `npm run dev` and export backup via `slidev export --format pptx` (preserving notes).
+
+<!-- anim-footer:start -->
+
+<img src="../assets/section-divider.svg" alt="" width="100%"/>
+
+<p align="center"><a href="04-python-ppt-generation.md">← Previous</a> &nbsp;•&nbsp; <a href="../README.md">Home</a> &nbsp;•&nbsp; <a href="../evaluation/presentation-quality-checklist.md">QA Checklist</a> &nbsp;•&nbsp; <a href="06-payment-gateway-integration.md">Next →</a></p>
+
+<p align="center">
+  <img src="../assets/footer-banner.svg" alt="Ultimate-AI-Agent-Skills Footer" width="100%"/>
+</p>
+<!-- anim-footer:end -->

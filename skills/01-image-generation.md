@@ -1,3 +1,18 @@
+<!-- anim-header:start -->
+<p align="center">
+  <img src="../assets/skill-01-image.svg" alt="Skill 01 Animated Header" width="100%"/>
+</p>
+
+<p align="center">
+  <a href="../README.md">🏠 Home</a> •
+  <a href="../evaluation/image-quality-checklist.md">✅ QA Checklist</a> •
+  <a href="../examples/image-generation/">🧪 Examples</a> •
+  <a href="../RESEARCH_METHODOLOGY.md">📊 Verification Matrix</a>
+</p>
+
+<img src="../assets/section-divider.svg" alt="" width="100%"/>
+<!-- anim-header:end -->
+
 # Skill 01 — High-Quality AI Image Generation
 
 > **Category ID:** `01-image-generation`  
@@ -329,3 +344,14 @@ Summary rubric (full scoring checklist in [evaluation/image-quality-checklist.md
 2. Load the user's **API-format** JSON graph (never the visual UI JSON format).
 3. Programmatically update prompt text, input sketch filename, and seed for each variation before POSTing to `/prompt` and awaiting completion via WebSocket.
 4. Save outputs indexed by variation ID and run QA inspection across all 10 renders.
+
+<!-- anim-footer:start -->
+
+<img src="../assets/section-divider.svg" alt="" width="100%"/>
+
+<p align="center">← Start &nbsp;•&nbsp; <a href="../README.md">Home</a> &nbsp;•&nbsp; <a href="../evaluation/image-quality-checklist.md">QA Checklist</a> &nbsp;•&nbsp; <a href="02-ui-ux-planning.md">Next →</a></p>
+
+<p align="center">
+  <img src="../assets/footer-banner.svg" alt="Ultimate-AI-Agent-Skills Footer" width="100%"/>
+</p>
+<!-- anim-footer:end -->

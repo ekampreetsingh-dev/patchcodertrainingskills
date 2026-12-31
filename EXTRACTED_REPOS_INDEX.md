@@ -1,6 +1,21 @@
+<!-- anim-header:start -->
+<p align="center">
+  <img src="assets/docs-banner.svg" alt="Extracted Repos Index Animated Header" width="100%"/>
+</p>
+
+<p align="center">
+  <a href="README.md">🏠 Home</a> •
+  <a href="EXTRACTED_MANIFEST.json">📦 JSON Manifest</a> •
+  <a href="docs/security-and-licensing.md">🔒 Security &amp; Licensing</a> •
+  <a href="RESEARCH_METHODOLOGY.md">📊 Verification Matrix</a>
+</p>
+
+<img src="assets/section-divider.svg" alt="" width="100%"/>
+<!-- anim-header:end -->
+
 # Extracted AI Agent Skills — Master Index
 
-> **Branch:** `feat/extracted-agent-skills` *(main branch remains clean and unchanged)*  
+> **Branch:** `feat/extracted-agent-skills` *(merged into `main` via PR #1)*  
 > **Extracted:** `2026-12-31T08:27:44Z`  
 > **Total Entries:** `30` · **Total Files:** `3,908` · **Total Size:** `77.69 MB`  
 > **Sources:** All 21 entries from `skills/01–07.md` + 9 entries from `skill_from_mohit_vaishnav.txt` (8 new unique repos; `greensock/gsap-skills` overlaps Cat 03) + active fork `idiap/coqui-ai-TTS`.
@@ -94,3 +109,13 @@
 | [`seamless_communication/`](07-subtitles-autodubbing-user-choice/seamless_communication/) | [facebookresearch/seamless_communication](https://github.com/facebookresearch/seamless_communication) | `paths` | `bbef466` | 26 | 0.83 MB | `MIT code / CC-BY-NC-4.0 weights` — NO commercial use on pretrained weights (CC-BY-NC-4.0) | Code/docs/inference reference only — pretrained weights are CC-BY-NC-4.0 (NO commercial use!). |
 | [`coqui-ai-TTS/`](07-subtitles-autodubbing-user-choice/coqui-ai-TTS/) | [coqui-ai/TTS](https://github.com/coqui-ai/TTS) | `paths` | `dbf1a08` | 39 | 0.23 MB | `MPL-2.0 / CPML weights` — UNMAINTAINED upstream; XTTS weights CPML (non-commercial) | Original coqui-ai/TTS (stale since 2024-08-16). Prefer sibling idiap-coqui-ai-TTS! XTTS weights = CPML non-commercial. |
 | [`idiap-coqui-ai-TTS/`](07-subtitles-autodubbing-user-choice/idiap-coqui-ai-TTS/) | [idiap/coqui-ai-TTS](https://github.com/idiap/coqui-ai-TTS) | `paths` | `baccef1` | 48 | 0.26 MB | `MPL-2.0 / CPML weights` — Active fork (MPL-2.0 code); XTTS weights CPML (non-commercial) | Verified active continuation fork (PyPI: coqui-tts). MPL-2.0 code OK commercially; XTTS weights remain CPML non-commercial. |
+
+<!-- anim-footer:start -->
+<img src="assets/section-divider.svg" alt="" width="100%"/>
+
+<p align="center"><a href="README.md">← Back to Ultimate-AI-Agent-Skills</a></p>
+
+<p align="center">
+  <img src="assets/footer-banner.svg" alt="Ultimate-AI-Agent-Skills Footer" width="100%"/>
+</p>
+<!-- anim-footer:end -->

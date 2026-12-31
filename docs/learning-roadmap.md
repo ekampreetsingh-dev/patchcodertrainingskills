@@ -1,3 +1,19 @@
+<!-- anim-header:start -->
+<p align="center">
+  <img src="../assets/docs-banner.svg" alt="Documentation Animated Header" width="100%"/>
+</p>
+
+<p align="center">
+  <a href="../README.md">🏠 Home</a> •
+  <a href="architecture.md">Architecture</a> •
+  <a href="agent-integration-guide.md">Integration</a> •
+  <a href="learning-roadmap.md">Roadmap</a> •
+  <a href="security-and-licensing.md">Security &amp; Licensing</a>
+</p>
+
+<img src="../assets/section-divider.svg" alt="" width="100%"/>
+<!-- anim-header:end -->
+
 # Learning Roadmap — Mastering the 7 AI Agent Capabilities
 
 A structured 5-phase progression for engineers and AI agent builders adopting **Ultimate-AI-Agent-Skills**.
@@ -36,3 +52,14 @@ A structured 5-phase progression for engineers and AI agent builders adopting **
 - Wire deterministic validators (`validate.py`, Playwright screenshots, webhook unit tests, `ffprobe`/CPS checkers) into tool calls.
 - Measure agent outputs consistently against all 6 checklists inside [`evaluation/`](../evaluation/).
 - Establish a quarterly review cadence to re-verify upstream repo activity, API breaking changes, and licenses in [RESEARCH_METHODOLOGY.md](../RESEARCH_METHODOLOGY.md).
+
+<!-- anim-footer:start -->
+
+<img src="../assets/section-divider.svg" alt="" width="100%"/>
+
+<p align="center"><a href="../README.md">← Back to Ultimate-AI-Agent-Skills</a></p>
+
+<p align="center">
+  <img src="../assets/footer-banner.svg" alt="Ultimate-AI-Agent-Skills Footer" width="100%"/>
+</p>
+<!-- anim-footer:end -->
