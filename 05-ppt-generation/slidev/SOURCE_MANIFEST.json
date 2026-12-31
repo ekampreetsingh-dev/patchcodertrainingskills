@@ -1,0 +1,21 @@
+{
+  "category": "05-ppt-generation",
+  "folder": "slidev",
+  "source_repo": "https://github.com/slidevjs/slidev",
+  "branch": "main",
+  "commit_sha": "57995a7fab3b67df632154fa31133a716317d9ee",
+  "extraction_mode": "paths",
+  "subpath_or_filter": [
+    ".claude-plugin",
+    "package.json",
+    "docs/guide",
+    "demo/starter",
+    "packages/slidev/package.json"
+  ],
+  "license": "MIT",
+  "commercial_flag": "SAFE_COMMERCIAL",
+  "extracted_at": "2026-12-31T08:27:44Z",
+  "file_count": 31,
+  "size_bytes": 155499,
+  "notes": "Slidev guide docs, starter deck, and Claude plugin metadata."
+}

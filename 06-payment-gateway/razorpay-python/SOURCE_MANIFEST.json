@@ -1,0 +1,15 @@
+{
+  "category": "06-payment-gateway",
+  "folder": "razorpay-python",
+  "source_repo": "https://github.com/razorpay/razorpay-python",
+  "branch": "master",
+  "commit_sha": "059e3f75efc7077f62eb43e8e2a6b069729cf4e2",
+  "extraction_mode": "full",
+  "subpath_or_filter": null,
+  "license": "MIT",
+  "commercial_flag": "SAFE_COMMERCIAL",
+  "extracted_at": "2026-12-31T08:27:44Z",
+  "file_count": 225,
+  "size_bytes": 972410,
+  "notes": "Full official Razorpay Python SDK + all 31 resource docs."
+}

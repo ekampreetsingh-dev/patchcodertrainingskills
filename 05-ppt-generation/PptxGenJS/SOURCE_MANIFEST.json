@@ -1,0 +1,22 @@
+{
+  "category": "05-ppt-generation",
+  "folder": "PptxGenJS",
+  "source_repo": "https://github.com/gitbrent/PptxGenJS",
+  "branch": "master",
+  "commit_sha": "3c9ec1b687c174952166f6a34b5e87ebf69fa469",
+  "extraction_mode": "paths",
+  "subpath_or_filter": [
+    "package.json",
+    "tsconfig.json",
+    "CHANGELOG.md",
+    "types",
+    "src",
+    "demos/modules"
+  ],
+  "license": "MIT",
+  "commercial_flag": "SAFE_COMMERCIAL",
+  "extracted_at": "2026-12-31T08:27:44Z",
+  "file_count": 28,
+  "size_bytes": 907167,
+  "notes": "Complete PptxGenJS TypeScript types, core source, and demo modules."
+}

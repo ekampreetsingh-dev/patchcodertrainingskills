@@ -1,0 +1,21 @@
+{
+  "category": "07-subtitles-autodubbing-user-choice",
+  "folder": "idiap-coqui-ai-TTS",
+  "source_repo": "https://github.com/idiap/coqui-ai-TTS",
+  "branch": "dev",
+  "commit_sha": "baccef17232ef18bb2152a6b503e717cf8ed0a23",
+  "extraction_mode": "paths",
+  "subpath_or_filter": [
+    "AI_POLICY.md",
+    "pyproject.toml",
+    "docs/source",
+    "TTS/api.py",
+    "TTS/.models.json"
+  ],
+  "license": "MPL-2.0 / CPML weights",
+  "commercial_flag": "ACTIVE_FORK_CPML_WEIGHTS",
+  "extracted_at": "2026-12-31T08:27:44Z",
+  "file_count": 48,
+  "size_bytes": 277558,
+  "notes": "Verified active continuation fork (PyPI: coqui-tts). MPL-2.0 code OK commercially; XTTS weights remain CPML non-commercial."
+}

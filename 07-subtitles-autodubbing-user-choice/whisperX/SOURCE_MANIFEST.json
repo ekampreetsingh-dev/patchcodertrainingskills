@@ -1,0 +1,15 @@
+{
+  "category": "07-subtitles-autodubbing-user-choice",
+  "folder": "whisperX",
+  "source_repo": "https://github.com/m-bain/whisperX",
+  "branch": "main",
+  "commit_sha": "46a4714dd56f39ff83c037dd63680abfcd287178",
+  "extraction_mode": "full",
+  "subpath_or_filter": null,
+  "license": "BSD-2-Clause",
+  "commercial_flag": "CHECK_WEIGHTS_SEPARATELY",
+  "extracted_at": "2026-12-31T08:27:44Z",
+  "file_count": 36,
+  "size_bytes": 845934,
+  "notes": "Full WhisperX CLI/library + docs (verify pyannote/wav2vec2 model cards)."
+}

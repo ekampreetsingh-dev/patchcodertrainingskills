@@ -1,0 +1,15 @@
+{
+  "category": "06-payment-gateway",
+  "folder": "razorpay-mcp-server",
+  "source_repo": "https://github.com/razorpay/razorpay-mcp-server",
+  "branch": "main",
+  "commit_sha": "82a7a3804da515617d5d5507b040cced3388e284",
+  "extraction_mode": "full",
+  "subpath_or_filter": null,
+  "license": "MIT",
+  "commercial_flag": "SAFE_COMMERCIAL",
+  "extracted_at": "2026-12-31T08:27:44Z",
+  "file_count": 117,
+  "size_bytes": 1165926,
+  "notes": "Full official Razorpay Go MCP Server (45 tools, OAuth remote & Docker local)."
+}

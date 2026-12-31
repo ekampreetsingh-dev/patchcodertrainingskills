@@ -1,0 +1,15 @@
+{
+  "category": "03-web-animations",
+  "folder": "emilkowalski-skills",
+  "source_repo": "https://github.com/emilkowalski/skills",
+  "branch": "main",
+  "commit_sha": "3ee2f065beba5b627beba0217d79d17b9c2a8423",
+  "extraction_mode": "full",
+  "subpath_or_filter": null,
+  "license": "MIT",
+  "commercial_flag": "SAFE_COMMERCIAL",
+  "extracted_at": "2026-12-31T08:27:44Z",
+  "file_count": 41,
+  "size_bytes": 402067,
+  "notes": "Added from skill_from_mohit_vaishnav.txt (motion & UI polish skills)."
+}

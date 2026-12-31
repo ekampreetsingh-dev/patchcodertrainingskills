@@ -1,0 +1,19 @@
+{
+  "name": "design",
+  "description": "Design UI before you build it: clickable prototypes, low-fi wireframes, hi-fi variations, and live-tweakable mockups as standalone HTML — plus five review passes that audit and fix their own output. A setup wizard binds the skill to your project's own design system, so artifacts come out in your design language, not a generic one.",
+  "version": "0.1.0",
+  "author": {
+    "name": "scanadi"
+  },
+  "homepage": "https://github.com/scanadi/design-skill",
+  "repository": "https://github.com/scanadi/design-skill",
+  "license": "MIT",
+  "keywords": [
+    "design",
+    "prototype",
+    "wireframe",
+    "ui",
+    "accessibility",
+    "design-system"
+  ]
+}

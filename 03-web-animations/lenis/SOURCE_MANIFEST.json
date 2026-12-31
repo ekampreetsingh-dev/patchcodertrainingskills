@@ -1,0 +1,23 @@
+{
+  "category": "03-web-animations",
+  "folder": "lenis",
+  "source_repo": "https://github.com/darkroomengineering/lenis",
+  "branch": "main",
+  "commit_sha": "a115fba97712b40b7ec650fbbefb4883101a9341",
+  "extraction_mode": "paths",
+  "subpath_or_filter": [
+    "skills",
+    ".agents",
+    "plugin.json",
+    "MANIFESTO.md",
+    "V2-ROADMAP.md",
+    "package.json",
+    "packages"
+  ],
+  "license": "MIT",
+  "commercial_flag": "SAFE_COMMERCIAL",
+  "extracted_at": "2026-12-31T08:27:44Z",
+  "file_count": 78,
+  "size_bytes": 298446,
+  "notes": "Lenis packages (core, react, snap, vue), built-in skills, and docs."
+}

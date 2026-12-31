@@ -1,0 +1,15 @@
+{
+  "category": "03-web-animations",
+  "folder": "motion-ai-kit",
+  "source_repo": "https://github.com/motiondivision/ai-kit",
+  "branch": "main",
+  "commit_sha": "293de53a125d2f1626a5a315fe33d99b0b5349a6",
+  "extraction_mode": "full",
+  "subpath_or_filter": null,
+  "license": "MIT (package.json)",
+  "commercial_flag": "SAFE_COMMERCIAL",
+  "extracted_at": "2026-12-31T08:27:44Z",
+  "file_count": 48,
+  "size_bytes": 403955,
+  "notes": "Added from skill_from_mohit_vaishnav.txt (official Motion AI Kit / MCP)."
+}

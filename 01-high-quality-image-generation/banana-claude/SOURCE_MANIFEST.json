@@ -1,0 +1,15 @@
+{
+  "category": "01-high-quality-image-generation",
+  "folder": "banana-claude",
+  "source_repo": "https://github.com/AgriciDaniel/banana-claude",
+  "branch": "main",
+  "commit_sha": "08e329b37dae396fc869c10d3494c5950d1d61c2",
+  "extraction_mode": "full",
+  "subpath_or_filter": null,
+  "license": "MIT",
+  "commercial_flag": "SAFE_COMMERCIAL",
+  "extracted_at": "2026-12-31T08:21:56Z",
+  "file_count": 67,
+  "size_bytes": 1980583,
+  "notes": "Added from skill_from_mohit_vaishnav.txt (planned Gemini image workflow; requires user's own paid Gemini API key)."
+}

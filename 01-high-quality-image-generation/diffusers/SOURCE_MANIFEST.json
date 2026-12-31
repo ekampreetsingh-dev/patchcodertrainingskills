@@ -1,0 +1,24 @@
+{
+  "category": "01-high-quality-image-generation",
+  "folder": "diffusers",
+  "source_repo": "https://github.com/huggingface/diffusers",
+  "branch": "main",
+  "commit_sha": "a3159a156ea2e7de15ec981de18517ead8ba8a36",
+  "extraction_mode": "paths",
+  "subpath_or_filter": [
+    "PHILOSOPHY.md",
+    "pyproject.toml",
+    ".claude-plugin",
+    "docs/source/en/using-diffusers",
+    "examples/text_to_image",
+    "examples/dreambooth",
+    "examples/controlnet",
+    "examples/instruct_pix2pix"
+  ],
+  "license": "Apache-2.0",
+  "commercial_flag": "CHECK_WEIGHTS_SEPARATELY",
+  "extracted_at": "2026-12-31T08:21:56Z",
+  "file_count": 146,
+  "size_bytes": 3763818,
+  "notes": "Selective docs/guides/training examples extracted."
+}

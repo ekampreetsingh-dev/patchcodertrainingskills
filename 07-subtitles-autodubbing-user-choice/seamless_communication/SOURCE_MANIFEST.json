@@ -1,0 +1,23 @@
+{
+  "category": "07-subtitles-autodubbing-user-choice",
+  "folder": "seamless_communication",
+  "source_repo": "https://github.com/facebookresearch/seamless_communication",
+  "branch": "main",
+  "commit_sha": "bbef466fb2071367c67b9b4e0e48d51952b464f5",
+  "extraction_mode": "paths",
+  "subpath_or_filter": [
+    "ACCEPTABLE_USE_POLICY",
+    "SEAMLESS_LICENSE",
+    "MIT_LICENSE",
+    "pyproject.toml",
+    "Seamless_Tutorial.ipynb",
+    "docs",
+    "src/seamless_communication/inference"
+  ],
+  "license": "MIT code / CC-BY-NC-4.0 weights",
+  "commercial_flag": "NON_COMMERCIAL_WEIGHTS_PROHIBITED",
+  "extracted_at": "2026-12-31T08:27:44Z",
+  "file_count": 26,
+  "size_bytes": 872639,
+  "notes": "Code/docs/inference reference only \u2014 pretrained weights are CC-BY-NC-4.0 (NO commercial use!)."
+}

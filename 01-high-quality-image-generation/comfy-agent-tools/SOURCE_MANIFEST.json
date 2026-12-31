@@ -1,0 +1,15 @@
+{
+  "category": "01-high-quality-image-generation",
+  "folder": "comfy-agent-tools",
+  "source_repo": "https://github.com/quinteroac/comfy-agent-tools",
+  "branch": "main",
+  "commit_sha": "c0fae7c86335cb074d89551f6a1085b34579d7dd",
+  "extraction_mode": "full",
+  "subpath_or_filter": null,
+  "license": "MIT",
+  "commercial_flag": "CHECK_WEIGHTS_SEPARATELY",
+  "extracted_at": "2026-12-31T08:21:56Z",
+  "file_count": 91,
+  "size_bytes": 1467903,
+  "notes": "Full agent skills + uv Python CLI repo extracted."
+}
